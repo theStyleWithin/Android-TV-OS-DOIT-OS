@@ -33,6 +33,11 @@ what DOIT-OS changes.
 | `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
 | `docs/` | [Build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
 
+## Make your own
+
+Use this as a base for your own project, with or without an AI agent. No
+permission needed. See [docs/FORKING.md](docs/FORKING.md).
+
 ## Licence
 
 This project's own files are under the [REE Open Source License 2.0](LICENSE.md)
