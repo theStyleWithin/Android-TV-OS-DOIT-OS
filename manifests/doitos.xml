@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="doitos" fetch="https://github.com/theStyleWithin" />
+    <project name="Android-TV-OS-DOIT-OS" path="vendor/extra" remote="doitos" revision="main" />
+</manifest>

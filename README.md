@@ -1,2 +1,40 @@
-# Android-TV-OS-DOIT-OS
-offline-first local account only debloated UI gaming enhanced performance android OS designed for set top boxes like the NVIDIA SHIELD TV
+# DOIT-OS
+
+An offline-first, local-account-only, debloated Android TV OS for set-top boxes
+such as the NVIDIA SHIELD TV. A pro-AI project.
+
+DOIT-OS is a layer on top of [LineageOS](https://lineageos.org) 22.2 (Android 15).
+LineageOS supplies the kernel and hardware support; this repository holds only
+what DOIT-OS changes.
+
+**Status: starter layout. It has not been built or run on a device.**
+
+## Targets
+
+| Build | Models |
+|---|---|
+| `foster` | SHIELD TV 2015, 2015 Pro, 2017, 2019 Pro |
+| `sif` | SHIELD TV 2019 (tube) |
+
+## Goals
+
+- No Google or NVIDIA apps or services; proprietary drivers only where the hardware needs them.
+- Works without any online account, with several local users.
+- No background network connections you did not ask for.
+- Gaming performance measured against plain LineageOS.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `product.mk` | Build changes, picked up by LineageOS as `vendor/extra/product.mk` |
+| `apps/debloat/` | Stub app that removes unwanted apps from the build |
+| `overlay/` | Android settings overrides |
+| `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
+| `docs/` | [Build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
+
+## Licence
+
+This project's own files are under the [REE Open Source License 2.0](LICENSE.md)
+([source](https://github.com/theStyleWithin/REE-Open-Source-License-REE-1.0-)).
+LineageOS, Android, the kernel and vendor drivers keep their own licences.

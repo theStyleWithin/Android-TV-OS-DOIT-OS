@@ -1,0 +1,12 @@
+// An app with no code. Modules listed in "overrides" are left out of the image.
+// See docs/PACKAGES.md.
+android_app {
+    name: "DoitDebloat",
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    product_specific: true,
+    overrides: [
+        "TegraZone_Next",
+        "Updater",
+    ],
+}
