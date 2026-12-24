@@ -1,11 +1,11 @@
 # Background network use
 
-None of these has been changed or measured yet.
+Nothing here has been measured on a device yet.
 
 | Connection | Plan |
 |---|---|
-| Connectivity (captive portal) check | Disable or point elsewhere |
-| Network time sync | Choose a server, or make it optional |
+| Connectivity (captive portal) check | Unchanged; needs a choice of replacement server |
+| Network time sync | Changed from Google's server to `time.cloudflare.com` in `overlay/` |
 | LineageOS updater | Removed, see [PACKAGES.md](PACKAGES.md) |
 | Private DNS probing | Measure |
 

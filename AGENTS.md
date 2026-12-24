@@ -9,4 +9,5 @@ This is a pro-AI project. Using it with an AI agent is welcome.
 - Record every removed app and the reason in `docs/PACKAGES.md`.
 - Flashing erases the device. Ask the person before running any flashing or
   unlocking command.
+- Don't trade gaming performance for hardening. See `docs/HARDENING.md`.
 - Working on a fork? Read `docs/FORKING.md`.
