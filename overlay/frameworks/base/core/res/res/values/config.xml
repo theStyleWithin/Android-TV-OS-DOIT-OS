@@ -3,4 +3,9 @@
     <!-- Several local users on one box. -->
     <bool name="config_enableMultiUser">true</bool>
     <integer name="config_multiuserMaximumUsers">8</integer>
+
+    <!-- Time sync without Google's server. -->
+    <string-array translatable="false" name="config_ntpServers">
+        <item>ntp://time.cloudflare.com</item>
+    </string-array>
 </resources>

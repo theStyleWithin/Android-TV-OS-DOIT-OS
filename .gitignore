@@ -1,0 +1,6 @@
+# Signing keys never belong in this repository.
+*.pk8
+*.pem
+*.x509.pem
+*.keystore
+*.jks

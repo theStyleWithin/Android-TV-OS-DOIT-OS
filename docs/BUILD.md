@@ -19,8 +19,17 @@ Then build one target:
 
 ```bash
 source build/envsetup.sh
-breakfast foster
-brunch foster
+breakfast foster user
+brunch foster user
 ```
 
-Use `sif` in place of `foster` for the 2019 tube. Do not set `WITH_GMS`.
+Keep `user` on both lines, or the build falls back to `userdebug`, which is
+meant for development. Use `sif` in place of `foster` for the 2019 tube. Do not
+set `WITH_GMS`, `WITH_SU` or `WITH_ADB_INSECURE`.
+
+## Sign with your own keys
+
+By default a build is signed with public test keys, which anyone can use. Before
+sharing or relying on a build, follow
+[LineageOS: signing builds](https://wiki.lineageos.org/signing_builds). Keep the
+private keys backed up and out of any repository.
