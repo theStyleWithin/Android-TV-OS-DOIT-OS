@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Several local users on one box. -->
+    <bool name="config_enableMultiUser">true</bool>
+    <integer name="config_multiuserMaximumUsers">8</integer>
+</resources>
