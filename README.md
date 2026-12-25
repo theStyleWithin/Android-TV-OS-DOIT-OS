@@ -2,8 +2,8 @@
 
 ## **Android with a Linux attitude**
 
-An offline-first, debloated, Android-based desktop OS for gaming and tinkering
-on set-top boxes such as the NVIDIA SHIELD TV, with local accounts and a planned
+An offline-first, debloated, Android-based desktop OS for gaming and tinkering,
+made only for the NVIDIA SHIELD TV set-top box, with local accounts and a planned
 KDE-style taskbar and game mode. A pro-AI project.
 
 DOIT-OS is a layer on top of [LineageOS](https://lineageos.org) 22.2 (Android 15).
