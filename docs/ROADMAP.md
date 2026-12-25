@@ -93,6 +93,15 @@ It was tried as a web mockup only. Still to do: build it in the Android
 interface, check that it stays smooth on the Shield, and offer a setting to calm
 it down or turn it off.
 
+### Highlight effect: "Calm"
+
+The quieter choice beside pop2:
+
+- The card grows a little, with a soft white glow.
+- One faint, wide glass band drifts from right to left every 5 seconds.
+- The other cards dim only slightly.
+- No heartbeat, ring burst, flash, sparkles or colour tints.
+
 ### Game icon frames (planned)
 
 The user picks the shape of their game icons: **Circle, Square, Portrait or
