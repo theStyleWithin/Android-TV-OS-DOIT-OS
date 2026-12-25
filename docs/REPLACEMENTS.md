@@ -4,6 +4,6 @@
 |---|---|---|
 | Launcher | `Catapult` | Keep, or write a DOIT-OS launcher |
 | On-screen keyboard | `LeanbackIME` | Test with a controller |
-| App store | None included | F-Droid, or sideload only |
+| App store | F-Droid | See [ROADMAP.md](ROADMAP.md) |
 | Web view | From LineageOS | Keep |
 | Local users | Enabled in `overlay/` | Does TV Settings show a user switcher? |

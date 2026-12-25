@@ -32,7 +32,7 @@ what DOIT-OS changes.
 | `apps/debloat/` | Stub app that removes unwanted apps from the build |
 | `overlay/` | Android settings overrides |
 | `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
-| `docs/` | [Build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
+| `docs/` | [roadmap](docs/ROADMAP.md), [build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
 
 ## Make your own
 
