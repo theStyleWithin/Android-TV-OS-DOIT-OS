@@ -712,6 +712,44 @@ Videos of the mockup (made-up games):
 
 ![First-run setup mockup](media/first-run-setup.png)
 
+### Sign-in and lock screen (planned)
+
+**Who's playing?**
+- A row of accounts with name and picture, moved through with a controller.
+- Hidden users are not shown; blurred ones stay blurred.
+- With one account and no PIN, the box goes straight in.
+
+**Unlocking**
+- A PIN typed on screen, or a button pattern on the controller. A keyboard works
+  too.
+- After 5 wrong tries there is a wait that gets longer.
+
+**The lock screen**
+- Clock and date over your wallpaper.
+- Sleep, restart and shut down.
+- Notification text is hidden by default.
+
+**When it locks**
+- After waking from sleep.
+- After an idle time you choose, off by default.
+- Never while a game or video is playing.
+
+**Child accounts**
+- A parent sets their PIN and can reset it.
+- Screen time limits show here: "Time's up for today".
+
+**Forgotten PIN**
+- There is no email recovery, since there are no online accounts.
+- That account's data may be unrecoverable, so setup should say so and suggest a
+  USB backup.
+
+**Boot animation**
+- A short DO IT logo. Load a custom one by USB, or turn it off.
+
+Still to check: TV builds normally have no lock screen like this, so it may depend
+on the tablet build or our own work. The controller pattern would be ours to
+build.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
