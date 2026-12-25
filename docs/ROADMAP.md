@@ -76,6 +76,22 @@ interface is eye candy: your games and settings stay the same underneath.
   dashboard, with our own art and sounds.
 - People can make and share more.
 
+### Card row highlight effect: "pop2" (chosen look)
+
+What happens to the game you highlight with the joystick:
+
+- The card grows and pulses like a heartbeat, with a glow in the game's colour.
+- The other cards dim.
+- A white ring bursts outward as you land on it, with a quick flash.
+- Window-glass bands (one broad, three thin) with icy blue and pink tints slide
+  across it from right to left, fade out and repeat every 2.2 seconds.
+- A star sparkle turns in the top-right and bottom-left corners.
+- The card's edge lights up and dims as the bands cross.
+
+It was tried as a web mockup only. Still to do: build it in the Android
+interface, check that it stays smooth on the Shield, and offer a setting to calm
+it down or turn it off.
+
 ### Our own customization system (planned)
 
 Our own version of the idea behind
