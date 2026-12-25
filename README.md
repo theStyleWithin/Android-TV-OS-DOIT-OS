@@ -17,6 +17,10 @@ ownership of the box you bought and paid for.**
 - **Everyone's welcome to report bugs, AI fans or not.** This is a pro-AI project,
   and that isn't up for debate in Issues.
 - **Bring bugs, leave the baggage.**
+- **DOIT OS is "NOT" and "never-will-become" a community driven project.** DOIT OS
+  is an "isolated empire" on its own island in cyberspace, and the project author
+  is the OS's emperor. "Community driven" forks live outside of the OS's original
+  repository, created by the project author, aka the DOIT OS emperor.
 
 ## About
 
