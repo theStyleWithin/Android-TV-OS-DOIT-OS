@@ -51,7 +51,12 @@ what DOIT-OS changes.
 ## Make your own
 
 Use this as a base for your own project, with or without an AI agent. No
-permission needed. See [docs/FORKING.md](docs/FORKING.md).
+permission needed. See [docs/FORKING.md](docs/FORKING.md), which has a starter
+prompt to paste into your AI agent.
+
+**Wish it ran on your device?** DOIT-OS is made only for the SHIELD TV, but if
+your device can be unlocked and takes a custom OS, you're encouraged to fork it
+and [make your own version](docs/FORKING.md#want-it-on-another-device).
 
 ## Licence
 
