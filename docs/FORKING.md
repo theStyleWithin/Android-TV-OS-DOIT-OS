@@ -8,9 +8,6 @@ keep the copyright notice and the [licence](../LICENSE.md), or a link to it.
 Your own changes can be under any terms you like. LineageOS, Android and the
 drivers keep their own licences.
 
-You can say your project is based on DOIT-OS. Please don't suggest that DOIT-OS
-or its author endorses it.
-
 ## Starter prompt for your AI agent
 
 Use it to make your own version of DOIT-OS, or to build an app idea of your own.
@@ -70,5 +67,15 @@ custom OS.** You also need the means, the motivation and a way to build.
 | Android settings | `overlay/` |
 | Supported devices | The LineageOS build target; start from a device LineageOS already supports |
 
-The author would love to see what you make, if you choose to share it. You don't
-have to.
+## From the author
+
+I would love to see what projects are made with DOIT OS. However, in the spirit
+of DOIT OS, I still don't want to know or care what you do on your own time with
+the source code of your project. You don't need to tell me or ask. You are not
+obligated to ask, show, brag or claim. While building, you can say it's based on
+DOIT OS, just don't say we endorse it.
+
+"We don't endorse it" is not a negative reflection of your project. You are still
+fine to not ask permission, I don't care. If I see your projects, I will look on
+my own terms. Just keep your distance and have fun with your new toys. I like to
+be left alone and have obligations to no one. This makes it easy for everyone.
