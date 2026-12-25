@@ -633,13 +633,12 @@ eye candy: your games and settings stay the same underneath.
 - **Console style layouts are not available to select at first.** You have to
   import them as template files that you made, whether you coded it yourself or
   got an AI to do it for you.
-
 - **The card row is the default layout.**
 - A layout changes the whole arrangement, not only the colours.
 - Switch layouts from the quick menu without restarting.
-- Start with two or three, such as a card row, a cross menu and a tile
-  dashboard, with our own art and sounds.
-- People can make and share more.
+- Built in from the start: card row, cross menu and tile dashboard, with our own
+  art and sounds. No console styles.
+- People can make and share more as template files.
 
 ### Card row highlight effect: "pop2" (chosen look)
 
@@ -1501,13 +1500,16 @@ Our own version of the idea behind
 game mode. Decky works on Steam's interface, so ours is written for DOIT-OS.
 
 - Customization settings to preview, switch and import layouts.
-- Prototype layouts for several interfaces that can take over game mode.
-- A starter kit an AI agent can work from: a template, an example and
+- Prototype layouts for several interfaces that can take over game mode. The
+  built-in ones are not console styles.
+- A starter kit you or an AI agent can work from: a template, an example and
   instructions.
 
 Proposed: a layout is a folder that describes what goes where, with its art,
 sounds and colours, and runs no code of its own, so a downloaded one cannot snoop
 or break the box. Full plugins could come later, off until the user turns them on.
+
+To import a layout, its folder is packed into one template file.
 
 Styles wanted, each imported as a template file rather than built in:
 

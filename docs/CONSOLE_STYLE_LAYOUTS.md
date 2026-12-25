@@ -10,8 +10,7 @@ and the quick menu stay the same whichever look is picked.
 
 ![Console styles mockup](media/console-styles.png)
 
-The mockup shows rough shapes only. It was drawn before this plan and shows every
-style ready to pick.
+The mockup shows the screen before anything is imported.
 
 ## Console list
 
