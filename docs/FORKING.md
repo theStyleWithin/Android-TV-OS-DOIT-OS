@@ -3,10 +3,14 @@
 Take DOIT-OS and build something else with it. You don't need to ask. Change it,
 rename it, give it to an AI agent, and take it wherever works for you.
 
-The one condition: if you share these files, or a substantial portion of them,
-keep the copyright notice and the [licence](../LICENSE.md), or a link to it.
-Your own changes can be under any terms you like. LineageOS, Android and the
-drivers keep their own licences.
+**One rule:** if you share these files, or a big part of them, keep the copyright
+notice and the [licence](../LICENSE.md) (or a link to it) with them.
+
+**Your own stuff is yours.** Do what you like with it.
+
+**Borrowed stuff keeps its own rules.** That means things like LineageOS, Android,
+the drivers, Termux and Moonlight. Some of them say that if you change them and
+share it, you have to share your changes too.
 
 ## Starter prompt for your AI agent
 
@@ -65,7 +69,7 @@ custom OS.** You also need the means, the motivation and a way to build.
 | Which apps are left out | `apps/debloat/Android.bp`, and record why in [PACKAGES.md](PACKAGES.md) |
 | Which apps are added | `PRODUCT_PACKAGES` in `product.mk` |
 | Android settings | `overlay/` |
-| Supported devices | The LineageOS build target; start from a device LineageOS already supports |
+| Which device | The LineageOS build target. Any device you can unlock and put a custom OS on; it is easiest if LineageOS already supports it |
 
 ## From the project author
 
