@@ -165,6 +165,8 @@ Still to check: which of these LineageOS already provides on the Shield. Per-app
 blocking and the connection check get measured first, see
 [NETWORK.md](NETWORK.md) and [HARDENING.md](HARDENING.md).
 
+![Network and internet settings mockup](media/network-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
