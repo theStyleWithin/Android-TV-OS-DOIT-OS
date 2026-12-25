@@ -423,6 +423,10 @@ Still to check: using a USB drive as extra app space and network shares need
 testing on the Shield. SD cards apply only where a model or adapter can read
 them.
 
+The mockup shows sample drives, one with the drop-down list open:
+
+![Storage settings mockup](media/storage-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
