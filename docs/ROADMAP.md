@@ -103,6 +103,14 @@ Landscape**.
 - It can be changed later in Settings, UI interface settings, Game mode UI
   settings.
 - The pop2 effect follows whichever shape is picked.
+- The pop2 look on all four shapes is chosen.
+- Game art has to look good when cropped to each shape.
+
+Videos of the mockup (made-up games):
+
+- [pop2](media/pop2.mp4)
+- [pop2 moving across the games](media/pop2-all-games.mp4)
+- [pop2 on Portrait, Landscape, Square and Circle](media/pop2-shapes.mp4)
 
 ### Our own customization system (planned)
 
