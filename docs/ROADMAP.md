@@ -169,8 +169,7 @@ blank picture.
 - **Sound:** game sound, microphone, both or none. Microphone off by default.
 - **Maximum length:** 5, 15 or 30 minutes, or no limit.
 - **Save to:** box or USB drive.
-- **Instant replay:** save the last 30 seconds after something happens. Off by
-  default.
+- **Instant replay:** see Instant replay below.
 
 **Where it goes**
 - A **Recordings** gallery, sorted by game, kept per account.
@@ -180,6 +179,38 @@ blank picture.
 
 Still to check: recording must not cost gaming performance, so measure it on the
 Shield, especially 4K, 60 frames and instant replay. Some apps block recording.
+
+#### Instant replay (planned)
+
+**Turning it on**
+- Off by default.
+- Turn it on in quick access or settings, for all games or just chosen ones.
+- A small icon shows while it is running.
+
+**How it works**
+- It keeps only the last stretch of play and throws away anything older.
+- **Length:** 15 or 30 seconds, or 1, 2 or 5 minutes. 30 seconds by default.
+
+**Saving a moment**
+- Press **Save replay** in quick access, or a button combo of your choice.
+- The game keeps running.
+- A corner preview appears: **Play**, **Trim**, **Delete**, **Copy to USB**,
+  **Open in editor**.
+- Saved as MP4 or MKV into the Recordings gallery.
+
+**Privacy and safety**
+- Microphone off unless you turn it on.
+- Nothing is kept after you close the game, unless you saved it.
+- Nothing uploads.
+- Child accounts only if a parent allows it.
+
+**Protecting performance**
+- 720p or 1080p at 30 frames; no 4K for replay.
+- Turns itself off if the game starts to stutter or space runs low, and says so.
+
+Still to check: replay records the whole time you play, so it is the feature most
+likely to slow a game, and its constant writing adds storage wear. A rough
+estimate at 1080p is 45 MB for 30 seconds. Measure all of it on the Shield.
 
 #### Video trimmer and editor (planned)
 
