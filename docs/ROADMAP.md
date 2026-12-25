@@ -30,6 +30,9 @@ This is a plan. Nothing here has been built or run on a device yet.
 **Privacy, security and performance**
 - Hardened, but never at the cost of gaming performance.
 
+**"Zero mascots."** DOIT-OS does not need one to sell itself; people will like it
+when they try it.
+
 ## Size target
 
 **Goal:** the whole vision here, working and playable, in no more than **1 GB** installed.
@@ -1644,4 +1647,3 @@ project writes itself. Each forked project goes in its own repository.
 ## Open questions
 
 - Gaming focus: native Android games, emulation, or PC streaming?
-- Mascot?
