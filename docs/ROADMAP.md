@@ -749,9 +749,8 @@ Videos of the mockup (made-up games):
 **Boot animation**
 - A short DO IT logo. Load a custom one by USB, or turn it off.
 
-Still to check: TV builds normally have no lock screen like this, so it may depend
-on the tablet build or our own work. The controller pattern would be ours to
-build.
+Still to check: TV builds normally have no lock screen like this, so it may need
+our own work. The controller pattern would be ours to build.
 
 ![Lock screen mockup](media/lock-screen.png)
 
@@ -1603,7 +1602,7 @@ project writes itself. Each forked project goes in its own repository.
 | Phase | Goal | Done when |
 |---|---|---|
 | 0. Groundwork (done) | Layout, licence, fork docs, first hardening | On `main` |
-| 1. First boot | Build the LineageOS tablet variant of `foster` and run it | It boots; controller, Wi-Fi, sound and video work |
+| 1. First boot | Build LineageOS for `foster` and run it | It boots; controller, Wi-Fi, sound and video work |
 | 2. Clean-up and apps | Check apps and network traffic; removable apps; stores | Everything has a reason to be there and can be uninstalled |
 | 3. Desktop | Taskbar, app menu, windows, themes | It works with mouse, keyboard and controller |
 | 4. Game mode | Switchable layouts from the start; library, quick menu, switching | It can be used with a controller alone, in at least two layouts |
@@ -1612,10 +1611,8 @@ project writes itself. Each forked project goes in its own repository.
 
 ## Things to check
 
-- **Which Shield the author has.** Phase 1 assumes a `foster` model. No listed
-  tablet build was found for the 2019 tube (`sif`), which has only 2 GB of RAM.
-- **Tablet base.** The current docs and build commands use the TV builds. Update
-  them once the tablet build is confirmed. Some TV apps may behave differently.
+- **Which Shield the author has.** Phase 1 assumes a `foster` model. The 2019 tube
+  (`sif`) has only 2 GB of RAM.
 - **Windowed mode.** Android 15's is basic; test Taskbar on it early.
 - **Build machine.** Ideally Linux with a few hundred GB free.
 - **Frame rate.** Aim for a steady 60 fps.
