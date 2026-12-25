@@ -75,6 +75,29 @@ launcher and keyboard become removable once another is installed.
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Proposed |
 
+## Our own terminal (planned)
+
+Instead of bundling Termux, we build our own terminal for DOIT-OS: a new build of
+[Termux](https://github.com/termux/termux-app) made to work like
+[Alias Maker](https://github.com/theStyleWithin/Alias-maker), the author's own
+terminal, with "training wheels" and "seat belts". It assumes the person using it
+is new to terminals.
+
+Ideas to carry over from Alias Maker:
+- A searchable database of installed commands and what they do.
+- Custom commands in your own words, showing the real command first.
+- A typo helper that runs nothing until you choose.
+- A yes before anything that installs, removes or updates.
+- A command log, so you can check what happened.
+
+To check:
+- Termux is GPL v3, so our build of it must share its source under GPL v3. Alias
+  Maker is Apache 2.0.
+- Termux packages are built for its own app ID. A renamed build would likely need
+  its own rebuilt packages.
+- Alias Maker is a desktop Linux program, so its features need rewriting for
+  Android.
+
 ## Building on other projects
 
 We borrow open-source code and rebuild our own versions where that is faster.
