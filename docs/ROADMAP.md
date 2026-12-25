@@ -903,6 +903,8 @@ Still to check: an open-source app to start from, such as
 [Material Files](https://github.com/zhanghai/MaterialFiles), and its size and
 licence.
 
+![File manager mockup](media/file-manager.png)
+
 ### Task monitor (planned)
 
 - What is running, with memory and processor use for each.
@@ -919,6 +921,8 @@ ordinary app can see.
 
 Still to check: which readings the SHIELD reports, such as temperature and frame
 rate.
+
+![Task monitor mockup](media/task-monitor.png)
 
 ### Main settings screen (planned)
 
