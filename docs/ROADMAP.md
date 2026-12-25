@@ -195,6 +195,10 @@ The game menu opens it as its own screen, built to be used with a controller.
 - Add text or music, or mute the sound.
 - Save as a new video, so the original stays.
 
+**Save as**
+- **MP4,** the default.
+- **MKV,** needs FFmpeg, listed under Licences.
+
 Saving an edit re-makes the video, so it waits until no game is running.
 
 Possible base: [Media3 Transformer](https://developer.android.com/media/media3/transformer),
