@@ -151,6 +151,8 @@ keyboard for search.
 *Accounts.* Each account has its own favourites and hidden apps. Child accounts
 see only allowed apps, and cannot uninstall unless a parent allows it.
 
+![App menu mockup](media/app-menu.png)
+
 **Windows**
 - Drag, resize, minimise, maximise and close.
 - Snap to halves and quarters.
