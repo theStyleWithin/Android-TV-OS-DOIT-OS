@@ -1,8 +1,11 @@
 # Roadmap
 
-DOIT-OS is one more piece of the author's "open-garden" software suite: software
-you control, can change and can leave. It aims to feel like an Android desktop
-gaming computer.
+DOIT-OS is part of the author's "open-garden" software suite. It aims to feel
+like an Android desktop gaming computer.
+
+**Open garden** means the software the author makes. Some software made by others
+shares its spirit and fits the kind of software the author wants to make, but it
+is not part of the suite.
 
 This is a plan. Nothing here has been built or run on a device yet.
 
@@ -50,6 +53,8 @@ Steam's own interface does not run natively on the Shield, so this is our own.
 
 ## Apps
 
+The third-party apps below are not part of the open-garden suite.
+
 All preinstalled apps should be installed as ordinary apps on first boot, so they
 uninstall cleanly. A factory reset brings them back. The core the box cannot run
 without, such as Settings and the system interface, is the exception. The
@@ -57,39 +62,11 @@ launcher and keyboard become removable once another is installed.
 
 | App | Purpose | Status |
 |---|---|---|
-| Hopper Launcher | The author's suite | Proposed preinstall |
 | F-Droid | App store | Wanted |
 | GitHub's Android app | Wanted by the author | See open questions |
 | "foss" | Wanted by the author | See open questions |
 | Obtainium | Installs apps from GitHub releases, no account | Proposed |
 | Moonlight | Streams games from your own PC | Proposed |
-
-## The open-garden suite
-
-[Hopper Launcher](https://github.com/theStyleWithin/hopper-launcher) gathers
-these apps, downloads them from their GitHub releases and reports updates. The
-plan is to preinstall it (uninstallable, like everything else) so the suite is
-one tap away. It has an Android test build for 64-bit devices.
-
-Android status is read from each project's README and build files. None has been
-tried on a Shield.
-
-| App | Android |
-|---|---|
-| [HopTunes](https://github.com/theStyleWithin/Hop-tunes) | Yes |
-| [Anti-Social](https://github.com/theStyleWithin/anti-social) | Yes |
-| [sudo make art](https://github.com/theStyleWithin/sudo-make-art) | Yes |
-| [HopCast](https://github.com/theStyleWithin/hopcast) | Has an Android build workflow |
-| [sudo make music](https://github.com/theStyleWithin/sudo-make-music) | Untested; no on-device AI model for phones yet |
-| [Desktop College Dorms](https://github.com/theStyleWithin/Desktop-college-dorms) | Yes, as Mobile College Dorms |
-| [Offline Persona](https://github.com/theStyleWithin/offline-persona) | Test build |
-| [Offline Waifu Life](https://github.com/theStyleWithin/Offline-waifu-lifu) | Planned |
-| [Alias Maker](https://github.com/theStyleWithin/Alias-maker) | None found |
-| [Screech](https://github.com/theStyleWithin/Screech) | None found |
-| [Sidequest Mail](https://github.com/theStyleWithin/sidequest-mail) | None found |
-
-Phone apps may need work for a TV screen, mouse and controller. 64-bit-only
-builds will not run on the 2019 tube (`sif`), whose apps are 32-bit.
 
 ## Building on other projects
 
