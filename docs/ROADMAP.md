@@ -1685,6 +1685,24 @@ project writes itself. Each forked project goes in its own repository.
 | 6. Sharing | Releases, USB update files, backup and recovery, install guide | A stranger can install and fork it |
 | 7. Comfort | Accessibility, languages, date and time, first-run setup | Someone new can set it up their own way |
 
+## After it works: just effing do it
+
+For when DOIT OS is fully working and people are using it. Making your own version
+is not the only thing to do on the side. Have an idea for an app that does not
+exist yet? Take this repository and the prompt below, tell an AI agent what you
+have in mind, bring your idea to life and just effing do it.
+
+```text
+Read the README.md and docs/ROADMAP.md of this DOIT-OS repository:
+https://github.com/theStyleWithin/Android-TV-OS-DOIT-OS
+
+I have an idea for an app to run on DOIT OS that doesn't exist yet: [your idea].
+
+Build it as its own project, not as a change to the OS. Make it work with a
+controller, mouse and keyboard on a TV. Explain things in plain words, ask me
+when you're unsure, and don't call anything working until it has run.
+```
+
 ## Things to check
 
 - **Which Shield the author has.** Phase 1 assumes a `foster` model. The 2019 tube
