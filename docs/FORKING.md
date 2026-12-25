@@ -69,13 +69,15 @@ custom OS.** You also need the means, the motivation and a way to build.
 
 ## From the author
 
-I would love to see what projects are made with DOIT OS. However, in the spirit
-of DOIT OS, I still don't want to know or care what you do on your own time with
-the source code of your project. You don't need to tell me or ask. You are not
-obligated to ask, show, brag or claim. While building, you can say it's based on
-DOIT OS, just don't say we endorse it.
+I would love to see what projects are made with DOIT OS. But in the spirit of
+DOIT OS, what you do with your project on your own time is your business. You
+don't need to ask me, tell me, show it off or brag about it. **Apart from keeping
+the licence notice when you share my files, you owe me nothing.**
 
-"We don't endorse it" is not a negative reflection of your project. You are still
-fine to not ask permission, I don't care. If I see your projects, I will look on
-my own terms. Just keep your distance and have fun with your new toys. I like to
-be left alone and have obligations to no one. This makes it easy for everyone.
+You can say your project is based on DOIT OS. Just don't say I endorse it. That
+is nothing against your project: I simply don't endorse projects, and you still
+don't need my permission.
+
+If I come across your project, I will look on my own terms. I like to be left
+alone and have obligations to no one, so please keep your distance and have fun
+with your new toys. This makes it easy for everyone.
