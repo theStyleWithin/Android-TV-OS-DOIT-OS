@@ -148,6 +148,39 @@ blank picture.
 
 ![Screenshot preview mockup](media/screenshot-preview.png)
 
+#### Screen recording (planned)
+
+**Starting**
+- Press **Record screen** in quick access, or hold the screenshot button combo.
+- The menu slides away and a 3-second countdown runs.
+
+**While it records**
+- A small red dot and timer sit in a corner and are not part of the video.
+- Open quick access to pause or stop.
+- It warns when space is low and stops safely before the drive is full.
+
+**When you stop**
+- A corner preview, like screenshots: **Play**, **Delete**, **Trim**, **Copy to
+  USB**.
+
+**Settings**
+- **Quality:** 720p, 1080p or 4K (1080p by default).
+- **Frame rate:** 30 or 60 (30 by default).
+- **Sound:** game sound, microphone, both or none. Microphone off by default.
+- **Maximum length:** 5, 15 or 30 minutes, or no limit.
+- **Save to:** box or USB drive.
+- **Instant replay:** save the last 30 seconds after something happens. Off by
+  default.
+
+**Where it goes**
+- A **Recordings** gallery, sorted by game, kept per account.
+- Nothing uploads on its own.
+
+**Child accounts** cannot record unless a parent allows it.
+
+Still to check: recording must not cost gaming performance, so measure it on the
+Shield, especially 4K, 60 frames and instant replay. Some apps block recording.
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
