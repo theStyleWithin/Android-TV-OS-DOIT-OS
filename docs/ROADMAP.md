@@ -259,6 +259,10 @@ A save state freezes the game at that exact moment, so you can jump back to it.
 - Timed auto-save every few minutes, off by default, in its own slots so it never
   overwrites yours.
 
+**How the slots are shown** (remembered for next time)
+- **View:** Grid, List or Preview (one large picture beside the slot names).
+- **Size:** Small, Medium or Large, for Grid and List.
+
 **Looking after them**
 - **Lock** a slot so it cannot be overwritten or deleted.
 - Name or delete slots.
@@ -278,6 +282,14 @@ Still to check: how our menu talks to each emulator. RetroArch is one candidate
 that can take these commands; which emulators come with the box is not settled.
 
 ![Save state slots mockup](media/save-states.png)
+
+Small grid:
+
+![Save slots as a small grid](media/save-states-small.png)
+
+List:
+
+![Save slots as a list](media/save-states-list.png)
 
 ### Console-style layouts
 
