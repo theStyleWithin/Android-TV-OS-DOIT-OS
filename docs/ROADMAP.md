@@ -184,6 +184,8 @@ turned off.
 - Some apps will not resize. They open at a fixed size, and the box says so.
 - A background window may be closed to save memory, and reloads when you return.
 
+![Windows mockup](media/windows.png)
+
 **Desktop**
 - Wallpaper, shortcuts, folders and widgets.
 - Right-click menus.
