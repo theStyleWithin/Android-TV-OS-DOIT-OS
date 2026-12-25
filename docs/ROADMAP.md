@@ -59,7 +59,7 @@ launcher and keyboard become removable once another is installed.
 | F-Droid | App store | Wanted |
 | GitHub's Android app | Find and get open-source software; needs a GitHub account | Preinstalled |
 | "foss" | Wanted by the author | See open questions |
-| Obtainium | Installs apps from GitHub releases, no account | Proposed |
+| Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Proposed |
 
 ## Building on other projects
