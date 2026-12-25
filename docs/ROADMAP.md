@@ -215,6 +215,8 @@ display settings, open terminal here.
 *Accounts.* Each account has its own desktop. A parent can lock the layout for a
 child account.
 
+![Desktop mockup](media/desktop.png)
+
 **Included tools**
 - File manager, our own terminal, settings and a task monitor to see and close
   what is running.
