@@ -912,7 +912,8 @@ an Android version can, rather than an Android-style file manager.
 
 **Accounts**
 - Each account sees only its own files, plus a shared folder.
-- Child accounts: no APK installs, and no network shares unless allowed.
+- Child accounts: an APK waits on standby, not installed, until a parent approves
+  it. No network shares unless allowed.
 
 ![Doit explorer mockup](media/file-manager.png)
 
@@ -1182,6 +1183,12 @@ Built around offline, local accounts.
 - **Unknown apps wait for approval:** if the box cannot tell what an app is, it
   does not install.
 
+*Installing from a file*
+- A child can pick an APK from storage or USB. It waits on standby and is not
+  installed until a parent approves it with their PIN.
+- Once approved, it installs and the child can play it.
+- If the parent says no, it is never installed.
+
 *No side doors*
 - The rules apply to every way of installing: F-Droid, Droid-ify, Obtainium,
   GitHub, USB and files.
@@ -1326,8 +1333,10 @@ under Accounts opens this screen, so the rules live in one place.
 - **Ask a parent** before anything new installs; unknown apps wait for approval.
 - **Website blocking,** so a blocked app's website is blocked too.
 - **Screen time:** daily hours and a bedtime.
+- **Approved games just work:** a child can play any game a parent has approved.
+  An APK the child picks waits on standby until then.
 - **No side doors:** child accounts cannot use developer mode, computer
-  debugging, unknown apps or factory reset.
+  debugging or factory reset, or install anything without approval.
 
 **App permissions**
 - **See which apps** can use the microphone, camera, location and files.
