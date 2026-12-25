@@ -112,6 +112,40 @@ The mockup shows the menu over a sample game:
 
 ![Quick access menu mockup](media/quick-access.png)
 
+#### Taking a screenshot (planned)
+
+**The moment you press it**
+1. The menu slides away first, so it is not in the picture.
+2. The screen flashes and plays a shutter sound.
+3. A small preview appears in the corner for a few seconds. The game keeps
+   running.
+
+**From the preview**
+- **View** it full screen.
+- **Delete** it.
+- **Copy to USB.**
+- **Use as** this game's icon or background.
+
+**Where it goes**
+- A **Screenshots** gallery on the box, sorted by game.
+- Each account keeps its own.
+- Saved as a picture file, at the screen's resolution.
+- Nothing uploads on its own.
+
+**Faster ways**
+- A button combo of your choice, without opening the menu.
+- Hold it to start a screen recording instead.
+
+**Choices in settings**
+- **Flash and sound:** On or Off.
+- **Where to save:** box or USB drive.
+
+**Child accounts** keep the short menu. A parent can turn on the screenshot
+button combo for them.
+
+Some video apps block screenshots; the box should say so instead of saving a
+blank picture.
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
