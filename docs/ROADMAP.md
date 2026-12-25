@@ -757,6 +757,10 @@ Videos of the mockup (made-up games):
 **Boot animation**
 - A short DO IT logo. Load a custom one by USB, or turn it off.
 
+![Boot animation mockup](media/boot-animation.png)
+
+- [Boot animation video](media/boot-animation.mp4)
+
 Still to check: TV builds normally have no lock screen like this, so it may need
 our own work. The controller pattern would be ours to build.
 
