@@ -30,6 +30,20 @@ This is a plan. Nothing here has been built or run on a device yet.
 **Privacy, security and performance**
 - Hardened, but never at the cost of gaming performance.
 
+## Size target
+
+**Goal:** the whole vision here, working and playable, in no more than **1 GB**.
+
+- The SHIELD has limited storage, so every part has to earn its space.
+- Count the OS and the apps that come with it. Games, saves and recordings are not
+  counted.
+- Record the size of each release, and of each thing added.
+
+Still to check: the official LineageOS 22.2 download for `foster` dated
+2026-12-14 is listed at 770 MiB, about 807 MB, before anything of ours is added.
+That is the compressed file; the space it takes once installed is larger and has
+not been measured. Measure it on the first build.
+
 ## Developer mode
 
 A tinkerer's OS: developer mode is on by default, and the user can turn it off.
@@ -45,14 +59,48 @@ the user.
 
 ## Desktop design
 
-- Bottom panel: app menu on the left, pinned and running apps in the middle,
-  clock, network, volume and Bluetooth on the right.
-- App menu with search, favourites, categories and power options.
-- Windows that can be dragged, resized, snapped and minimised.
-- Wallpaper, shortcuts and widgets on the desktop.
-- Panel that can be moved, resized and reordered.
-- Themes, icon packs, swappable launchers and animation settings.
-- Layouts that can be exported and shared.
+**Taskbar**
+- Bottom panel by default: app menu on the left, pinned and running apps in the
+  middle, clock, network, volume and Bluetooth on the right.
+- Move it to any edge, resize it, auto-hide it or reorder it.
+- Hover or highlight an app to see a preview of its window.
+
+**App menu**
+- Search by typing, favourites, categories and recent apps.
+- Power options and switch account.
+
+**Windows**
+- Drag, resize, minimise, maximise and close.
+- Snap to halves and quarters.
+- Alt+Tab to switch.
+- Virtual desktops.
+
+**Desktop**
+- Wallpaper, shortcuts, folders and widgets.
+- Right-click menus.
+
+**Included tools**
+- File manager, our own terminal, settings and a task monitor to see and close
+  what is running.
+
+**Customizing**
+- Themes, icon packs, fonts, swappable launchers and animation settings.
+- Layouts that can be exported and shared, or reset to default.
+
+**Input**
+- Mouse and keyboard are the best experience.
+- Controller: the stick moves a pointer, with an on-screen keyboard.
+- Keyboard shortcuts you can change.
+
+**Accounts**
+- Each account has its own desktop.
+- Child accounts get only their allowed apps.
+
+**Build in stages:** taskbar and app menu first, then windows, then customizing.
+
+Still to check: Android 15's built-in windowing is basic, so much of this may be
+our own work or borrowed from open-source projects. Some apps will not resize
+well, and with 2 or 3 GB of memory only a few windows are likely to stay running.
 
 ## Game mode design
 
