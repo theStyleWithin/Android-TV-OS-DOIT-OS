@@ -223,8 +223,13 @@ child account.
 
 **Customizing**
 
-*Themes.* Dark or light, accent colour, window and panel style (solid,
-see-through or glass), square or rounded corners.
+*Themes.* **DO IT Dark is the default theme** on first boot, in both desktop and
+game mode: ink and navy backgrounds, a mint accent with sky blue and lavender,
+orange for warnings, and glass panels. You can change to light, pick your own
+accent colour, window and panel style (solid, see-through or glass), and square
+or rounded corners.
+
+![DO IT Dark theme mockup](media/doit-dark.png)
 
 *Appearance.*
 - Icon packs and swappable launchers.
@@ -254,7 +259,8 @@ see-through or glass), square or rounded corners.
 *Accounts.* Each account has its own look. A parent can lock customizing for a
 child account.
 
-*Game mode* keeps its own look, with an option to match the desktop's colours.
+*Game mode* starts in DO IT Dark too, so both match. You can give it its own
+look.
 
 *Size:* fonts, icon packs and sounds count against the 1 GB target, so extras are
 optional downloads or added by USB.
@@ -1638,4 +1644,4 @@ project writes itself. Each forked project goes in its own repository.
 ## Open questions
 
 - Gaming focus: native Android games, emulation, or PC streaming?
-- Theme, colours or mascot?
+- Mascot?
