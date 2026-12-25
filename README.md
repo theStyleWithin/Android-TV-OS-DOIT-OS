@@ -21,7 +21,10 @@ what DOIT-OS changes.
 
 ## Goals
 
-- No Google or NVIDIA apps or services; proprietary drivers only where the hardware needs them.
+- No Google apps or services. You can add Google Play services yourself if you
+  want to, but we don't recommend it at DO IT OS.
+- No NVIDIA apps. NVIDIA drivers and services stay only where the hardware or
+  gaming performance needs them.
 - Works without any online account, with several local users.
 - No background network connections you did not ask for.
 - Hardened for privacy and security, but not at the cost of gaming performance. See [hardening](docs/HARDENING.md).
