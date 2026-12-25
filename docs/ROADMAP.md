@@ -692,16 +692,18 @@ Videos of the mockup (made-up games):
 
 **Steps**
 1. **Welcome:** language and a large text option.
-2. **Controller:** pair it; the SHIELD remote or a USB keyboard also works.
-3. **Screen:** resolution, and fit the picture to your TV.
-4. **Internet:** Wi-Fi, Ethernet or **Stay offline**, offered as a normal choice.
-5. **Date and time:** set by hand if offline.
-6. **Account:** name, picture and optional PIN, no email.
-7. **Start in:** game mode or desktop.
-8. **Look:** icon shape and highlight effect.
-9. **Apps:** untick any preinstalled app you do not want.
-10. **Privacy summary:** what is on and off, in plain words.
-11. **Done:** a short tour you can skip.
+2. **Accessibility:** large text, high contrast, screen reader and reduce motion,
+   before anything else.
+3. **Controller:** pair it; the SHIELD remote or a USB keyboard also works.
+4. **Screen:** resolution, and fit the picture to your TV.
+5. **Internet:** Wi-Fi, Ethernet or **Stay offline**, offered as a normal choice.
+6. **Date and time:** set by hand if offline.
+7. **Account:** name, picture and optional PIN, no email.
+8. **Start in:** game mode or desktop.
+9. **Look:** icon shape and highlight effect.
+10. **Apps:** untick any preinstalled app you do not want.
+11. **Privacy summary:** what is on and off, in plain words.
+12. **Done:** a short tour you can skip.
 
 **Rules**
 - **Back** works on every step, and most steps can be skipped.
@@ -966,6 +968,8 @@ rate.
 
 Still to check: which screen reader and voice can run offline. Android's usual
 one is TalkBack. They count against the 1 GB target, so they could be optional.
+
+![Accessibility mockup](media/accessibility.png)
 
 ### Main settings screen (planned)
 
