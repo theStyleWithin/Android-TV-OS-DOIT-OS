@@ -1004,6 +1004,8 @@ one is TalkBack. They count against the 1 GB target, so they could be optional.
 Still to check: how long the SHIELD keeps time while unplugged, since an offline
 box may need the clock set again; and which stardate formula to use.
 
+![Language, date and time mockup](media/language-time.png)
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
