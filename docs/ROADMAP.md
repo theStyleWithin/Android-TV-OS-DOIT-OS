@@ -1538,6 +1538,21 @@ in your own time.
 - Emulated system filters appear in the library only when there is something to
   show in them.
 
+**No web browser and no media player** come with the box. You add your own from
+F-Droid, Obtainium or USB.
+
+- If LineageOS brings its own along, remove them and record why in
+  docs/PACKAGES.md.
+- Screenshot preview and the video editor still play your own clips, and the bell
+  sound still works, including your MP3.
+- Android's web view stays, because other apps need it to show web pages.
+- Opening a link, song or video says you need an app first.
+- Wi-Fi sign-in pages, like at hotels, keep Android's small built-in screen.
+- Setup and help guides must be readable on the box without a browser.
+
+Still to check: what the LineageOS TV build includes, and that Wi-Fi sign-in works
+with no browser.
+
 ## Our own terminal (planned)
 
 Instead of bundling Termux, we build our own terminal for DOIT-OS: a new build of
