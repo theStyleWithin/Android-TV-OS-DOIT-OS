@@ -1671,6 +1671,8 @@ project writes itself. Each forked project goes in its own repository.
 - **"Potential" Google Play services framework support** (low priority). To be
   tested after the first build, see
   [the notes](AIagentsconcernsaboutinstallinggoogleplayservicesframework.md).
+- **Install from a USB stick** (planned). To be tried after the OS is built, see
+  [the flashing guide](FLASHING.md#installing-from-a-usb-stick-planned).
 
 ## Phases
 
