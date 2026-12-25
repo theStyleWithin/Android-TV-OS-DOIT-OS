@@ -2,6 +2,8 @@
 
 ## **Android with a Linux attitude**
 
+**A lightweight Android operating system for use with the NVIDIA SHIELD TV.**
+
 ## Mission statement
 
 **Your NVIDIA SHIELD TV should be yours after it's been sold to you. But by the
