@@ -317,6 +317,10 @@ a whole account to a file go beyond what Android gives for free. Android does
 not normally let the first (owner) account be removed, and some apps block
 saving their data.
 
+The mockup shows sample users, one with the drop-down list open:
+
+![Accounts settings mockup](media/accounts-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
