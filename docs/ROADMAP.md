@@ -181,6 +181,25 @@ blank picture.
 Still to check: recording must not cost gaming performance, so measure it on the
 Shield, especially 4K, 60 frames and instant replay. Some apps block recording.
 
+#### Video trimmer and editor (planned)
+
+The game menu opens it as its own screen, built to be used with a controller.
+
+**Trim**
+- Cut the start and end. Quick, with no loss of quality; the cut may land a
+  second or so off unless the video is re-made.
+
+**Edit**
+- Join clips and cut out the middle.
+- Change speed.
+- Add text or music, or mute the sound.
+- Save as a new video, so the original stays.
+
+Saving an edit re-makes the video, so it waits until no game is running.
+
+Possible base: [Media3 Transformer](https://developer.android.com/media/media3/transformer),
+Android's free video editing library. Still to check: speed on the Shield.
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
