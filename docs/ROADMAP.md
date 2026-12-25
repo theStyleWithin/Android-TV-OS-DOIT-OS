@@ -114,6 +114,8 @@ the user.
 
 *Controller:* a button jumps to the taskbar, then the D-pad moves along it.
 
+![Taskbar mockup](media/taskbar.png)
+
 **App menu**
 - Search by typing, favourites, categories and recent apps.
 - Power options and switch account.
