@@ -627,8 +627,12 @@ and graphics speed, fan, frame limit). Test each before offering it.
 
 ### Console-style layouts
 
-Pick your favourite console's interface and game mode takes on that look. The
-interface is eye candy: your games and settings stay the same underneath.
+Give game mode the look of your favourite console's interface. The interface is
+eye candy: your games and settings stay the same underneath.
+
+- **Console style layouts are not available to select at first.** You have to
+  import them as template files that you made, whether you coded it yourself or
+  got an AI to do it for you.
 
 - **The card row is the default layout.**
 - A layout changes the whole arrangement, not only the colours.
@@ -1505,7 +1509,7 @@ Proposed: a layout is a folder that describes what goes where, with its art,
 sounds and colours, and runs no code of its own, so a downloaded one cannot snoop
 or break the box. Full plugins could come later, off until the user turns them on.
 
-Styles wanted:
+Styles wanted, each imported as a template file rather than built in:
 
 | Maker | Consoles |
 |---|---|

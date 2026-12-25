@@ -1,12 +1,27 @@
 # Console style layouts "planned" templates
 
 Planned, not built. Starting templates for the console styles in game mode. Each
-one uses our own art and sounds. Card row stays the default, and games, settings
+one uses our own art and sounds.
+
+Console style layouts are not available to select at first. You have to import
+them as template files that you made, whether you coded it yourself or got an AI
+to do it for you. Card row stays the default, and games, settings
 and the quick menu stay the same whichever look is picked.
 
 ![Console styles mockup](media/console-styles.png)
 
-The mockup shows rough shapes only.
+The mockup shows rough shapes only. It was drawn before this plan and shows every
+style ready to pick.
+
+## Console list
+
+| Maker | Consoles |
+|---|---|
+| Nintendo | GameCube, Wii, DS, 3DS, Wii U, Switch and Switch 2 |
+| PlayStation | PSP, PS Vita, PS3, PS4, PS5 |
+| Sega | Dreamcast |
+| Xbox | Xbox 360, Xbox One, Xbox Series X |
+| Just for shits and giggles | Ouya, Google Stadia |
 
 ## Blank template
 
