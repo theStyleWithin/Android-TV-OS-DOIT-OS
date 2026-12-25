@@ -323,6 +323,8 @@ List:
 Still to check: SHIELD models have only 2 or 3 GB of memory, so big games are
 likely to be closed in the background. Test how many stay running.
 
+![Switch game row mockup](media/switch-game.png)
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
