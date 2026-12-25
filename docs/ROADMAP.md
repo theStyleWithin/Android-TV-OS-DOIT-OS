@@ -277,6 +277,8 @@ A save state freezes the game at that exact moment, so you can jump back to it.
 Still to check: how our menu talks to each emulator. RetroArch is one candidate
 that can take these commands; which emulators come with the box is not settled.
 
+![Save state slots mockup](media/save-states.png)
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
