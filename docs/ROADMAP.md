@@ -79,7 +79,7 @@ Styles wanted:
 | PlayStation | PSP, PS Vita, PS3, PS4, PS5 |
 | Sega | Dreamcast |
 | Xbox | Xbox 360, Xbox One, Xbox Series X |
-| Just for fun | Ouya, Stadia |
+| Just for shits and giggles | Ouya, Google Stadia |
 
 **Build this early.** Keep games, settings and the quick menu separate from the
 look, so a new layout only changes what you see. Adding this later would mean
