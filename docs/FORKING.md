@@ -13,17 +13,26 @@ or its author endorses it.
 
 ## Starter prompt for your AI agent
 
-Fork the repository, give your agent access to your fork, and paste this:
+Use it to make your own version of DOIT-OS, or to build an app idea of your own.
+For your own version, fork the repository and give your agent access to your
+fork. For an app, giving it this repository's address is enough. Then paste this:
 
 ```text
-Read README.md, AGENTS.md, docs/FORKING.md and docs/ROADMAP.md. I want to make
-my own version of DOIT-OS. My device is: [model]. What I want to change or keep
-is: [your ideas].
+Read README.md, AGENTS.md, docs/FORKING.md and docs/ROADMAP.md from
+https://github.com/theStyleWithin/Android-TV-OS-DOIT-OS (or from my fork).
 
-First check whether my device can be unlocked and can run a custom OS, and show
-me where you found that. If it can't, say so. Explain things in plain words, ask
-me when you're unsure, don't call anything working until a build or my device
-shows it, and ask me before anything that unlocks, flashes or erases.
+I want to: [make my own version of DOIT-OS / build an app that runs on it].
+My device is: [model]. My idea, and what I want to change or keep: [your ideas].
+
+If it's my own version: first check whether my device can be unlocked and can run
+a custom OS, and show me where you found that. If it can't, say so.
+
+If it's an app: build it as its own project, not as a change to the OS, and make
+it work with a controller, mouse and keyboard on a TV.
+
+Explain things in plain words, ask me when you're unsure, don't call anything
+working until it has been built and run, and ask me before anything that unlocks,
+flashes or erases.
 ```
 
 ## Want it on another device?
