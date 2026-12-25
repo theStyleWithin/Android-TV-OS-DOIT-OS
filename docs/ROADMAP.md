@@ -464,6 +464,10 @@ Still to check: parental controls, screen time and website blocking need our own
 code. With an unlocked bootloader, someone with the box and a computer could get
 around them.
 
+The mockup shows sample settings for one child account:
+
+![Privacy and security settings mockup](media/privacy-settings.png)
+
 ### System updates: USB only (planned)
 
 The box does not fetch or install system updates over the internet. Updates are
