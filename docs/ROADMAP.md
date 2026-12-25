@@ -680,6 +680,36 @@ Videos of the mockup (made-up games):
 - [pop2 moving across the games](media/pop2-all-games.mp4)
 - [pop2 on Portrait, Landscape, Square and Circle](media/pop2-shapes.mp4)
 
+### First-run setup (planned)
+
+**Aim:** offline-first, with an offline install. We tweak it until it is right.
+
+- The install carries everything it needs, so the download is bigger than an
+  online install would be. With the same apps, the installed size is about the
+  same.
+- Extras stay optional, added later from USB or a store.
+- The system is first flashed from a computer; then setup appears.
+
+**Steps**
+1. **Welcome:** language and a large text option.
+2. **Controller:** pair it; the SHIELD remote or a USB keyboard also works.
+3. **Screen:** resolution, and fit the picture to your TV.
+4. **Internet:** Wi-Fi, Ethernet or **Stay offline**, offered as a normal choice.
+5. **Date and time:** set by hand if offline.
+6. **Account:** name, picture and optional PIN, no email.
+7. **Start in:** game mode or desktop.
+8. **Look:** icon shape and highlight effect.
+9. **Apps:** untick any preinstalled app you do not want.
+10. **Privacy summary:** what is on and off, in plain words.
+11. **Done:** a short tour you can skip.
+
+**Rules**
+- **Back** works on every step, and most steps can be skipped.
+- No sign-in to any service.
+- **Restore from USB** is offered at the start, for a backup or an ejected
+  account.
+- Everything chosen can be changed later in settings.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
