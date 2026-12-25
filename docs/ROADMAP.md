@@ -503,8 +503,8 @@ A save state freezes the game at that exact moment, so you can jump back to it.
 - Some achievement modes, such as RetroAchievements' hardcore mode, do not allow
   loading states.
 
-Still to check: how our menu talks to each emulator. RetroArch is one candidate
-that can take these commands; which emulators come with the box is not settled.
+Still to check: how our menu talks to each emulator you add. Test each one; some
+may not work with it.
 
 ![Save state slots mockup](media/save-states.png)
 
@@ -1275,6 +1275,15 @@ launcher and keyboard become removable once another is installed.
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Preinstalled |
+
+**Zero emulators** come with the box, in the spirit of DO IT OS. You add your own
+in your own time.
+
+- Out of the box, only Android games work until you add an emulator.
+- Save and load states, and auto-save when switching, work only with an emulator
+  you added that supports them. Until then the menu greys them out.
+- Emulated system filters appear in the library only when there is something to
+  show in them.
 
 ## Our own terminal (planned)
 
