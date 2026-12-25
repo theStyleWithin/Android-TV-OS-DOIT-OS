@@ -146,6 +146,11 @@ Found in Settings, UI interface settings, Game mode UI settings.
 - **Start in game mode:** boot to game mode or the desktop.
 - **Reset to default look.**
 
+The settings screen mockup has the four pages on the left, the settings in the
+middle and a live preview on the right:
+
+![Game mode UI settings mockup](media/settings-screen.png)
+
 ### Our own customization system (planned)
 
 Our own version of the idea behind
