@@ -67,17 +67,19 @@ custom OS.** You also need the means, the motivation and a way to build.
 | Android settings | `overlay/` |
 | Supported devices | The LineageOS build target; start from a device LineageOS already supports |
 
-## From the author
+## From the project author
 
-I would love to see what projects are made with DOIT OS. But in the spirit of
-DOIT OS, what you do with your project on your own time is your business. You
-don't need to ask me, tell me, show it off or brag about it. **Apart from keeping
-the licence notice when you share my files, you owe me nothing.**
+The project author would love to see what projects are made with DOIT OS. But in
+the spirit of DOIT OS, what you do with your project on your own time is your
+business. You don't need to ask the project author, tell them, show it off or
+brag about it. **Apart from keeping the licence notice when you share the project
+author's files, you owe the project author nothing.**
 
-You can say your project is based on DOIT OS. Just don't say I endorse it. That
-is nothing against your project: I simply don't endorse projects, and you still
-don't need my permission.
+You can say your project is based on DOIT OS. Just don't say the project author
+endorses it. That is nothing against your project: the project author simply
+doesn't endorse projects, and you still don't need their permission.
 
-If I come across your project, I will look on my own terms. I like to be left
-alone and have obligations to no one, so please keep your distance and have fun
-with your new toys. This makes it easy for everyone.
+If the project author comes across your project, they will look on their own
+terms. The project author likes to be left alone and has obligations to no one,
+so please keep your distance and have fun with your new toys. This makes it easy
+for everyone.
