@@ -357,6 +357,10 @@ The mockup shows sample users, one with the drop-down list open:
 Still to check: turning network access off per app and restoring a single
 preinstalled app need testing on a real build.
 
+The mockup shows sample apps, one with the drop-down list open:
+
+![Apps settings mockup](media/apps-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
