@@ -1642,6 +1642,12 @@ We borrow open-source code and rebuild our own versions where that is faster.
 Borrowed code keeps its own licence and notices. The REE licence covers what this
 project writes itself. Each forked project goes in its own repository.
 
+## Coming soon
+
+- **"Potential" Google Play services framework support** (low priority). To be
+  tested after the first build, see
+  [the notes](AIagentsconcernsaboutinstallinggoogleplayservicesframework.md).
+
 ## Phases
 
 | Phase | Goal | Done when |
