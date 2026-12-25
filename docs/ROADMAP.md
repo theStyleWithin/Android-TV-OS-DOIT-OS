@@ -22,6 +22,10 @@ This is a plan. Nothing here has been built or run on a device yet.
 
 **Game mode**
 - Should feel like playing on a Steam Deck.
+- Ultra customizable: whole new interfaces can take over game mode.
+- Gets its own customization system, our version of the idea behind Decky Loader.
+- Anyone can take it to an AI agent and say, "Hey, make me a new interface to use
+  with DO IT OS."
 
 **Privacy, security and performance**
 - Hardened, but never at the cost of gaming performance.
@@ -62,14 +66,33 @@ Steam's own interface does not run natively on the Shield, so this is our own.
 
 ### Console-style layouts
 
-Ultra customizable: pick your favourite console's interface and game mode takes
-on that look.
+Pick your favourite console's interface and game mode takes on that look. The
+interface is eye candy: your games and settings stay the same underneath.
 
 - A layout changes the whole arrangement, not only the colours.
 - Switch layouts from the quick menu without restarting.
 - Start with two or three, such as a card row, a cross menu and a tile
   dashboard, with our own art and sounds.
 - People can make and share more.
+
+### Our own customization system (planned)
+
+Our own version of the idea behind
+[Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader), built into
+game mode. Decky works on Steam's interface, so ours is written for DOIT-OS.
+
+- Customization settings to preview, switch and import layouts.
+- Prototype layouts for several interfaces that can take over game mode.
+- A starter kit an AI agent can work from: a template, an example and
+  instructions.
+
+Proposed: a layout is a folder that describes what goes where, with its art,
+sounds and colours, and runs no code of its own, so a downloaded one cannot snoop
+or break the box. Full plugins could come later, off until the user turns them on.
+
+First mockups (web previews, not the Android interface):
+[game mode layouts](https://claude.ai/artifact/1ihXPiF3aexPgurzYdVz8n). Private
+unless the author shares it.
 
 Styles wanted:
 
