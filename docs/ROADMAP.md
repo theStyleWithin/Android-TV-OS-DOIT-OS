@@ -321,6 +321,42 @@ The mockup shows sample users, one with the drop-down list open:
 
 ![Accounts settings mockup](media/accounts-settings.png)
 
+### Apps settings (planned)
+
+**Installed apps**
+- **See everything,** including what came with the OS.
+- **Sort** by name, size or last used.
+- **Show as** a list or a grid.
+
+**Click an app** and a drop-down list appears, like on Accounts:
+- **Open.**
+- **Hide:** off the home screen, still installed.
+- **Uninstall.**
+- **More:** permissions, network access on or off, force stop, clear data, move
+  to USB.
+
+**Get apps**
+- **F-Droid:** the app store.
+- **Droid-ify:** another way to get F-Droid apps.
+- **Obtainium:** apps from GitHub releases, no account.
+- **GitHub app:** find open-source software; needs a GitHub account.
+- **Install from USB or a file.**
+- **Moonlight:** stream games from your PC (proposed).
+
+**Updates**
+- **Check for app updates:** only when you ask.
+- **Automatic updates:** Off unless you turn it on.
+
+**Defaults**
+- **Default apps** for web, video, music and files.
+- **Launcher and keyboard:** swap them, then remove the old one if you like.
+
+**Put back**
+- **Restore an app that came with the OS** without a factory reset.
+
+Still to check: turning network access off per app and restoring a single
+preinstalled app need testing on a real build.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
@@ -391,7 +427,7 @@ launcher and keyboard become removable once another is installed.
 |---|---|---|
 | F-Droid | App store | Wanted |
 | GitHub's Android app | Find and get open-source software; needs a GitHub account | Preinstalled |
-| "foss" | Wanted by the author | See open questions |
+| [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Proposed |
 
@@ -429,6 +465,7 @@ We borrow open-source code and rebuild our own versions where that is faster.
 | PC streaming | [Moonlight](https://github.com/moonlight-stream/moonlight-android) | GPL v3 | Bundle |
 | GitHub apps | [Obtainium](https://github.com/ImranR98/Obtainium) | GPL v3 | Bundle |
 | App store | [F-Droid](https://github.com/f-droid/fdroidclient) | GPL v3 | Bundle |
+| App store client | [Droid-ify](https://github.com/Droid-ify/client) | GPL v3 | Bundle |
 | Home screen ideas | [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Mixed, to check | Reference |
 
 Borrowed code keeps its own licence and notices. The REE licence covers what this
@@ -458,8 +495,6 @@ project writes itself. Each forked project goes in its own repository.
 
 ## Open questions
 
-- Which app is "foss"? Possibly the [Fossify](https://github.com/FossifyOrg)
-  set of basic apps.
 - Separate user profiles with their own saves, or one shared setup with guests?
 - Gaming focus: native Android games, emulation, or PC streaming?
 - Theme, colours or mascot?
