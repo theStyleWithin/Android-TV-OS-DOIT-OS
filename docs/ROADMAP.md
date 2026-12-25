@@ -121,6 +121,24 @@ Videos of the mockup (made-up games):
 - [pop2 moving across the games](media/pop2-all-games.mp4)
 - [pop2 on Portrait, Landscape, Square and Circle](media/pop2-shapes.mp4)
 
+### Main settings screen (planned)
+
+Sections down the left, the chosen section's options on the right:
+
+- **UI interface:** Game mode UI settings, desktop and taskbar, theme and
+  wallpaper, start in game mode or desktop.
+- **Network and internet:** Wi-Fi, Ethernet, network time.
+- **Controllers and Bluetooth:** pairing and button mapping.
+- **Display and sound:** resolution, HDMI-CEC, audio output.
+- **Accounts:** local users, up to 8, no sign-in or email, optional PIN.
+- **Apps:** installed apps, F-Droid and Obtainium, default apps.
+- **Storage:** internal storage and USB drives.
+- **Privacy and security:** app permissions, unknown apps, private DNS.
+- **Developer mode:** menu on, computer debugging off, rooted debugging off.
+- **About:** version, licences, restart or shut down.
+
+![Main settings mockup](media/main-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
