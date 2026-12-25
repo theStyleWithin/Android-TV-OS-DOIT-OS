@@ -213,6 +213,10 @@ a RedMagic controller reports over Bluetooth and cable (it may look exactly like
 an Xbox pad), and whether RedMagic is in the community list. Gyro aiming comes
 later, if the Shield can handle it.
 
+The mockup shows a sample controller detected as RedMagic:
+
+![Controllers and Bluetooth settings mockup](media/controller-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
