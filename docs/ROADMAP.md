@@ -93,6 +93,17 @@ It was tried as a web mockup only. Still to do: build it in the Android
 interface, check that it stays smooth on the Shield, and offer a setting to calm
 it down or turn it off.
 
+### Game icon frames (planned)
+
+The user picks the shape of their game icons: **Circle, Square, Portrait or
+Landscape**.
+
+- First-time setup, on the first boot after installing, asks which shape to start
+  with and shows a preview of each.
+- It can be changed later in Settings, UI interface settings, Game mode UI
+  settings.
+- The pop2 effect follows whichever shape is picked.
+
 ### Our own customization system (planned)
 
 Our own version of the idea behind
