@@ -971,6 +971,39 @@ one is TalkBack. They count against the 1 GB target, so they could be optional.
 
 ![Accessibility mockup](media/accessibility.png)
 
+### Language, date and time (planned)
+
+**Language**
+- Pick the system language, and a fallback for anything not translated.
+- Per account, and per app where the app allows it.
+- Keyboard layout and spoken voice are set separately.
+- Extra languages are optional, from a download or USB, to protect the 1 GB
+  target.
+
+**Klingon (tlhIngan Hol)**, just for shits and giggles
+- A selectable language.
+- Written in ordinary letters; the Klingon alphabet (pIqaD) could be an optional
+  font.
+- We translate our own menus; other apps and Android screens fall back to
+  English.
+- Labelled unofficial, since some translations will be rough.
+
+**Date and time**
+- Set by hand, or automatic when online, with a switch.
+- You choose the time zone; no location lookup.
+- 12 or 24 hour, date order and first day of the week.
+- The clock in the taskbar, lock screen and quick access can each be hidden.
+
+**Stardate**, just for shits and giggles
+- The system time can show as a stardate.
+- Files, backups and updates keep normal time underneath, so nothing breaks.
+
+**Region**
+- Number and temperature units.
+
+Still to check: how long the SHIELD keeps time while unplugged, since an offline
+box may need the clock set again; and which stardate formula to use.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
