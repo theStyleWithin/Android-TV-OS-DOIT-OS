@@ -33,6 +33,23 @@ This is a plan. Nothing here has been built or run on a device yet.
 **"Zero mascots."** DOIT-OS does not need one to sell itself; people will like it
 when they try it.
 
+## Gaming focus
+
+**The games you bring.** The OS does not push games on anyone. In this order:
+
+1. **Native Android games run great:** a steady frame rate, low input lag and
+   controllers that just work.
+2. **Your library is only yours:** what you installed or added, with no store
+   banners, suggestions or sponsored tiles.
+3. **Adding your own is easy,** including your emulators and ROMs. **"Zero
+   emulators"** come preinstalled. They show up in the same library, with save
+   states and switching where they allow it.
+4. **PC streaming as a bonus:** Moonlight is preinstalled and needs a PC that does
+   the heavy lifting.
+
+The test for a new feature: does it help you play your game? If it is there to get
+you to play something else, it is out.
+
 ## Size target
 
 **Goal:** the whole vision here, working and playable, in no more than **1 GB** installed.
@@ -1643,7 +1660,3 @@ project writes itself. Each forked project goes in its own repository.
 - **Windowed mode.** Android 15's is basic; test Taskbar on it early.
 - **Build machine.** Ideally Linux with a few hundred GB free.
 - **Frame rate.** Aim for a steady 60 fps.
-
-## Open questions
-
-- Gaming focus: native Android games, emulation, or PC streaming?
