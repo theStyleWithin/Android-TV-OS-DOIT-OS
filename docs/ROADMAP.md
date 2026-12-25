@@ -633,6 +633,8 @@ eye candy: your games and settings stay the same underneath.
 - **Console style layouts are not available to select at first.** You have to
   import them as template files that you made, whether you coded it yourself or
   got an AI to do it for you.
+- The starting templates and console list are in
+  [Console style layouts "planned" templates](CONSOLE_STYLE_LAYOUTS.md).
 - **The card row is the default layout.**
 - A layout changes the whole arrangement, not only the colours.
 - Switch layouts from the quick menu without restarting.
