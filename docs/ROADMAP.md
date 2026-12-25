@@ -239,6 +239,44 @@ Android's free video editing library. Still to check: speed on the Shield.
 
 ![Video editor mockup](media/video-editor.png)
 
+#### Save and load states (planned)
+
+A save state freezes the game at that exact moment, so you can jump back to it.
+
+**Saving**
+- Press **Save state** in quick access, or a button combo.
+- 10 slots per game, plus a quick slot.
+- Each slot shows a picture, date and play time.
+- It asks before overwriting a slot.
+
+**Loading**
+- Pick a slot from the list, seeing its picture first.
+- Asks before loading, since unsaved progress is lost.
+- **Undo load** brings you back to where you were.
+
+**Automatic**
+- Auto-save on closing a game, and offer **Resume** next time.
+- Timed auto-save every few minutes, off by default, in its own slots so it never
+  overwrites yours.
+
+**Looking after them**
+- **Lock** a slot so it cannot be overwritten or deleted.
+- Name or delete slots.
+- Back up and restore on USB.
+- Each account keeps its own, and ejecting an account takes them along.
+- Nothing uploads.
+
+**Where it works**
+- Only in emulators that support it. Android games do not generally offer save
+  states, so the menu greys out and says why.
+- A state may stop loading after an emulator update, so warn about it. The game's
+  own in-game save is the safer long-term one.
+- Some achievement modes, such as RetroAchievements' hardcore mode, do not allow
+  loading states.
+
+Still to check: how our menu talks to each emulator. RetroArch is one candidate
+that can take these commands; which emulators come with the box is not settled.
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
