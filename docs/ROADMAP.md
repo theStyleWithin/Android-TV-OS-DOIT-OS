@@ -187,8 +187,33 @@ turned off.
 ![Windows mockup](media/windows.png)
 
 **Desktop**
-- Wallpaper, shortcuts, folders and widgets.
-- Right-click menus.
+
+*Wallpaper.*
+- A picture, a slideshow or a plain colour.
+- Live wallpapers as an option, paused while a window covers them or a game runs.
+- Use a screenshot as the background.
+
+*Icons.*
+- Shortcuts to apps, games, files and folders.
+- A USB drive appears when you plug it in.
+- Snap to grid, sort, choose the size, or hide all icons.
+
+*Trash.* Deleted files go to a Trash you can restore from.
+
+*Widgets.*
+- Clock and date, system monitor, storage space, notes and media controls.
+- Drag to place, resize, lock in place.
+- Community widgets through our customization system.
+- No weather widget by default, since it needs the internet; it could be an
+  add-on.
+
+*Right-click menu:* new folder or file, paste, change wallpaper, add widget,
+display settings, open terminal here.
+
+*Controller:* the D-pad moves between icons; one button opens the menu.
+
+*Accounts.* Each account has its own desktop. A parent can lock the layout for a
+child account.
 
 **Included tools**
 - File manager, our own terminal, settings and a task monitor to see and close
