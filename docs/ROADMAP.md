@@ -568,6 +568,8 @@ LineageOS may need extra work for it and for USB port mode.
 Still to check: the recovery menu can also wipe the box, outside any account.
 Keeping children out of that needs separate work.
 
+![About settings mockup](media/about-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
