@@ -279,6 +279,30 @@ Built around offline, local accounts.
 - **Child account:** choose which apps and games they can use.
 - **Delete a user** and everything of theirs.
 
+**Child account limits** (parental controls)
+
+*How many*
+- **App limit:** the parent sets how many apps the child can install.
+- **Storage limit:** a cap on how much space the child can fill.
+
+*What kind*
+- **Allow or block by category,** for example games allowed, social media
+  blocked.
+- **Ask a parent:** the child requests an app and a parent approves it with
+  their PIN.
+- **Unknown apps wait for approval:** if the box cannot tell what an app is, it
+  does not install.
+
+*No side doors*
+- The rules apply to every way of installing: F-Droid, Droid-ify, Obtainium,
+  GitHub, USB and files.
+- Only a parent can change or turn off the limits.
+
+Still to check: this needs our own code on top of Android. Apps do not reliably
+say what kind they are, so we would likely keep our own category list that
+parents can correct. Blocking a social media app does not block its website;
+that needs the browser blocked or website filtering.
+
 **Click a user** and a drop-down list appears with three options:
 - **Open:** selects this account and opens it. It becomes the active sandbox,
   separate from the other accounts.
@@ -360,6 +384,44 @@ preinstalled app need testing on a real build.
 The mockup shows sample apps, one with the drop-down list open:
 
 ![Apps settings mockup](media/apps-settings.png)
+
+### Storage settings (planned)
+
+**Overview**
+- **Space bar:** how much is used and free.
+- **What is using it:** games, apps, videos, pictures and other files.
+- **Per user:** how much each person takes up.
+
+**Drives**
+- A list of the box's own storage, USB drives, SD cards and network shares.
+- **Click a drive** for a drop-down list, like on Accounts: **Open**, **Eject**,
+  **Rename** and **Format**.
+- **Format** asks twice, because it erases everything on the drive.
+
+**USB drives**
+- **Use as:** removable drive, or extra space for apps and games.
+- **Move** apps and games between drives.
+
+**Network shares**
+- **Add a folder from your PC or NAS** to play files and games from it.
+
+**Games**
+- **Choose where ROMs live,** so emulators look in one place.
+- **Choose where saves live,** and back them up.
+
+**Clean up**
+- **Clear caches.**
+- **Find big files.**
+- **Find apps you have not used** in a while.
+- **Nothing is deleted on its own:** you pick what goes.
+
+**Files**
+- **A built-in file manager** that works with a controller: copy, move, delete
+  and unzip.
+
+Still to check: using a USB drive as extra app space and network shares need
+testing on the Shield. SD cards apply only where a model or adapter can read
+them.
 
 ### Game mode UI settings (planned)
 
