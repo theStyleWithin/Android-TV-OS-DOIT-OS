@@ -146,6 +146,8 @@ button combo for them.
 Some video apps block screenshots; the box should say so instead of saving a
 blank picture.
 
+![Screenshot preview mockup](media/screenshot-preview.png)
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
