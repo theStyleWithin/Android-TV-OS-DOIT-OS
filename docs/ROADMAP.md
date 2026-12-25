@@ -188,6 +188,16 @@ controller, and brand detection.
   [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB); ask
   "Wrong brand?" once and remember the answer.
 
+**Act as another controller**
+- Any connected controller can be told to act as Xbox, PlayStation, Nintendo or
+  NVIDIA Shield, whatever it really is.
+- The chosen layout takes over how its buttons respond. For example, a RedMagic
+  pad acting as Nintendo gives B on the bottom button, A on the right, Y on the
+  left and X on top, and the on-screen icons match.
+- Proposed: the choice is remembered per controller, and "Itself" undoes it.
+- To check: whether games can be made to see the pad as that brand on the
+  Shield, not only receive the swapped buttons.
+
 **Third-party friendly**
 - **Unknown controller:** a short wizard ("press the bottom button") until every
   button and stick is set.
@@ -213,7 +223,7 @@ a RedMagic controller reports over Bluetooth and cable (it may look exactly like
 an Xbox pad), and whether RedMagic is in the community list. Gyro aiming comes
 later, if the Shield can handle it.
 
-The mockup shows a sample controller detected as RedMagic:
+The mockup shows a sample RedMagic controller acting as Nintendo:
 
 ![Controllers and Bluetooth settings mockup](media/controller-settings.png)
 
