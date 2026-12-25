@@ -69,6 +69,7 @@ Steam's own interface does not run natively on the Shield, so this is our own.
 Pick your favourite console's interface and game mode takes on that look. The
 interface is eye candy: your games and settings stay the same underneath.
 
+- **The card row is the default layout.**
 - A layout changes the whole arrangement, not only the colours.
 - Switch layouts from the quick menu without restarting.
 - Start with two or three, such as a card row, a cross menu and a tile
