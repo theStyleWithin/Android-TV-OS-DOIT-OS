@@ -341,7 +341,7 @@ The mockup shows sample users, one with the drop-down list open:
 - **Obtainium:** apps from GitHub releases, no account.
 - **GitHub app:** find open-source software; needs a GitHub account.
 - **Install from USB or a file.**
-- **Moonlight:** stream games from your PC (proposed).
+- **Moonlight:** stream games from your PC.
 
 **Updates**
 - **Check for app updates:** only when you ask.
@@ -433,7 +433,7 @@ launcher and keyboard become removable once another is installed.
 | GitHub's Android app | Find and get open-source software; needs a GitHub account | Preinstalled |
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
-| Moonlight | Streams games from your own PC | Proposed |
+| Moonlight | Streams games from your own PC | Preinstalled |
 
 ## Our own terminal (planned)
 
