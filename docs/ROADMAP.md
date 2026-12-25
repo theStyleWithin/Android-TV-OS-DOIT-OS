@@ -427,6 +427,61 @@ The mockup shows sample drives, one with the drop-down list open:
 
 ![Storage settings mockup](media/storage-settings.png)
 
+### Privacy and security settings (planned)
+
+**Parental controls** (locked behind a parent PIN). The Child account option
+under Accounts opens this screen, so the rules live in one place.
+- **Pick a child account** to set its rules.
+- **App limit and storage limit.**
+- **Allowed kinds of apps,** for example games yes, social media no.
+- **Ask a parent** before anything new installs; unknown apps wait for approval.
+- **Website blocking,** so a blocked app's website is blocked too.
+- **Screen time:** daily hours and a bedtime.
+- **No side doors:** child accounts cannot use developer mode, computer
+  debugging, unknown apps or factory reset.
+
+**App permissions**
+- **See which apps** can use the microphone, camera, location and files.
+- **Network access per app:** block any app from the internet.
+- **Unknown apps:** choose which apps can install others.
+
+**Locks**
+- **Screen lock and parent PIN.**
+- **Lock certain apps** behind a PIN.
+
+**Privacy**
+- **Offline mode, private DNS and random Wi-Fi address:** shortcuts to the
+  Network page.
+- **No Google apps and no tracking sign-ins.**
+- **Activity record:** see what apps accessed; it stays on the box.
+
+**Security**
+- **System update:** from a file on USB only, see below.
+- **Encryption and root status,** shown plainly.
+- **Antivirus-style scanning:** left out.
+
+Still to check: parental controls, screen time and website blocking need our own
+code. With an unlocked bootloader, someone with the box and a computer could get
+around them.
+
+### System updates: USB only (planned)
+
+The box does not fetch or install system updates over the internet. Updates are
+applied by hand, so the owner decides if and when the system changes.
+
+- **No over-the-air updater.** LineageOS's `Updater` is already left out, see
+  [PACKAGES.md](PACKAGES.md).
+- **Update from a file on a USB drive:** download the file on any computer, copy
+  it to the drive and choose it on the box.
+- **Check before installing:** the file must be signed for DOIT-OS; show its
+  version and ask for a yes.
+- **Nothing is forced:** no update pop-ups or deadlines.
+- App updates are separate and stay optional, see Apps.
+
+Still to check: applying a signed file from USB on the Shield, through recovery
+or a settings screen. Because nothing is pushed to the box, owners need to look
+for security fixes themselves.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
@@ -551,7 +606,7 @@ project writes itself. Each forked project goes in its own repository.
 | 3. Desktop | Taskbar, app menu, windows, themes | It works with mouse, keyboard and controller |
 | 4. Game mode | Switchable layouts from the start; library, quick menu, switching | It can be used with a controller alone, in at least two layouts |
 | 5. Gaming performance | Measure against plain LineageOS and tune | At least as good |
-| 6. Sharing | Releases, own updater, install guide | A stranger can install and fork it |
+| 6. Sharing | Releases, USB update files, install guide | A stranger can install and fork it |
 
 ## Things to check
 

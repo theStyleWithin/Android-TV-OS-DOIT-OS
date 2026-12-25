@@ -9,7 +9,8 @@ Read from the LineageOS `lineage-22.2` trees. Not yet confirmed in a built image
 | `TegraZone_Next` | NVIDIA games hub | NVIDIA app |
 | `Updater` | LineageOS over-the-air updater | Would offer stock LineageOS builds over DOIT-OS, and uses the network |
 
-Removing `Updater` means updates are installed by hand until DOIT-OS has its own.
+DOIT-OS does not update over the internet. System updates are applied by hand
+from a file on USB, see [ROADMAP.md](ROADMAP.md).
 
 ## Kept
 
