@@ -1,7 +1,5 @@
 # Roadmap
 
-**A lightweight Android operating system for use with the NVIDIA SHIELD TV.**
-
 DOIT-OS is part of an "open-garden" software suite: software you control, can
 change and can leave. It aims to feel like an Android desktop gaming computer.
 
