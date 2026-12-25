@@ -9,7 +9,9 @@ This is a plan. Nothing here has been built or run on a device yet.
 
 **Open and yours**
 - Offline-first, with local accounts only.
-- No Google apps or services, no NVIDIA apps or services such as GeForce NOW.
+- No Google apps or services.
+- No NVIDIA apps, such as GeForce NOW. NVIDIA drivers and services stay only
+  where the hardware or gaming performance needs them.
 - **Every app can be uninstalled, including the ones that come with the OS.** No
   blocked uninstall buttons.
 - A base that others can fork and build on, with or without an AI agent, without
