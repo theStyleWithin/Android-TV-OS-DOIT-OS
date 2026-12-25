@@ -884,6 +884,8 @@ SHIELD.
 Still to check: whether the TV build shows Android's notification list properly,
 or we need to build our own.
 
+![Notifications mockup](media/notifications.png)
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
