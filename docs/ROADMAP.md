@@ -753,6 +753,34 @@ build.
 
 ![Lock screen mockup](media/lock-screen.png)
 
+### Backup and recovery (planned)
+
+**Backup**
+- To a USB drive you choose; nothing uploads.
+- Pick what goes in: accounts, settings, game saves, apps list, screenshots and
+  recordings.
+- Manual, or a reminder every so often (off by default).
+- It checks the file reads back before saying it is done.
+- Optional password on the backup.
+
+**Restore**
+- From first-run setup or settings.
+- Restore everything or just parts.
+
+**When something goes wrong**
+- **Safe mode:** starts with your added apps and themes off.
+- The default look comes back if a theme or layout breaks the screen.
+- The previous system version can be put back from a USB update file.
+- Factory reset is not available to child accounts.
+
+**When it will not start**
+- **Recovery menu:** restart, install an update file or wipe.
+- Last resort: reflash from a computer, which erases the box.
+- A plain-language rescue guide ships with each release.
+
+Still to check: what the SHIELD's recovery allows, including going back to an
+older version, and whether you can return to NVIDIA's original software.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
@@ -1275,15 +1303,6 @@ launcher and keyboard become removable once another is installed.
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Preinstalled |
-| [Brave](https://github.com/brave/brave-browser), Android version | Web browser | Preinstalled |
-
-Brave notes:
-- Third-party mirrors list recent arm64 builds at about 210 to 260 MB, which is a
-  large part of the 1 GB size target. Check the official release.
-- Keep it updated through Obtainium or a store, since system updates are by USB
-  only.
-- Still to check: which of its extras (rewards, wallet, AI, VPN, usage
-  reporting) are on by default, and turn off what we can.
 
 **Zero emulators** come with the box, in the spirit of DO IT OS. You add your own
 in your own time.
