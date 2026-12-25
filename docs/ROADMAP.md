@@ -291,6 +291,38 @@ List:
 
 ![Save slots as a list](media/save-states-list.png)
 
+#### Switch game (planned)
+
+**Opening it**
+- Choose **Switch game** in quick access, or hold a button combo.
+- A row of your recent games appears over the one you are playing.
+- Each shows a picture, name and when you last played.
+
+**Switching**
+- Pick a game and it opens.
+- **Quick swap** jumps between your last two games.
+- **Keep running:** a game still in memory resumes where it was.
+- **Closed:** if the box had to close it, it says so before you pick.
+
+**Not losing progress**
+- **Emulators:** auto-saves a state before switching, then offers **Resume**.
+- **Android games** have no save state, so it warns you first if the game might
+  be closed.
+
+**Managing**
+- Close a game from the row.
+- **Pin** favourites so they are always there.
+- **Browse library** for anything not listed.
+
+**Limits**
+- **How many games to remember:** 3, 5 or 10.
+- Only one game is in focus at a time; the others are paused, with no sound.
+- Instant replay and recording stop when you switch.
+- Child accounts only see games they are allowed to play.
+
+Still to check: SHIELD models have only 2 or 3 GB of memory, so big games are
+likely to be closed in the background. Test how many stay running.
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
