@@ -1689,19 +1689,9 @@ project writes itself. Each forked project goes in its own repository.
 
 For when DOIT OS is fully working and people are using it. Making your own version
 is not the only thing to do on the side. Have an idea for an app that does not
-exist yet? Take this repository and the prompt below, tell an AI agent what you
-have in mind, bring your idea to life and just effing do it.
-
-```text
-Read the README.md and docs/ROADMAP.md of this DOIT-OS repository:
-https://github.com/theStyleWithin/Android-TV-OS-DOIT-OS
-
-I have an idea for an app to run on DOIT OS that doesn't exist yet: [your idea].
-
-Build it as its own project, not as a change to the OS. Make it work with a
-controller, mouse and keyboard on a TV. Explain things in plain words, ask me
-when you're unsure, and don't call anything working until it has run.
-```
+exist yet? Take this repository and the
+[starter prompt](FORKING.md#starter-prompt-for-your-ai-agent) to an AI agent,
+tell it what you have in mind, bring your idea to life and just effing do it.
 
 ## Things to check
 
