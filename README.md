@@ -2,6 +2,10 @@
 
 ## **Android with a Linux attitude**
 
+**Your NVIDIA SHIELD TV should be yours after it's been sold to you. But by the
+design of the box's "OS", it says otherwise. DOIT OS reclaims ownership of the box
+you bought and paid for, by design.**
+
 An offline-first, debloated, Android-based desktop OS for gaming and tinkering,
 made only for the NVIDIA SHIELD TV set-top box, with local accounts and a planned
 KDE-style taskbar and game mode. A pro-AI project.
