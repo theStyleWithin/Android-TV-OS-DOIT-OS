@@ -1,11 +1,7 @@
 # Roadmap
 
-DOIT-OS is part of the author's "open-garden" software suite. It aims to feel
-like an Android desktop gaming computer.
-
-**Open garden** means the software the author makes. Some software made by others
-shares its spirit and fits the kind of software the author wants to make, but it
-is not part of the suite.
+DOIT-OS is part of an "open-garden" software suite: software you control, can
+change and can leave. It aims to feel like an Android desktop gaming computer.
 
 This is a plan. Nothing here has been built or run on a device yet.
 
@@ -52,8 +48,6 @@ This is a plan. Nothing here has been built or run on a device yet.
 Steam's own interface does not run natively on the Shield, so this is our own.
 
 ## Apps
-
-The third-party apps below are not part of the open-garden suite.
 
 All preinstalled apps should be installed as ordinary apps on first boot, so they
 uninstall cleanly. A factory reset brings them back. The core the box cannot run
