@@ -112,6 +112,31 @@ Videos of the mockup (made-up games):
 - [pop2 moving across the games](media/pop2-all-games.mp4)
 - [pop2 on Portrait, Landscape, Square and Circle](media/pop2-shapes.mp4)
 
+### Game mode UI settings (planned)
+
+Found in Settings, UI interface settings, Game mode UI settings.
+
+**Look**
+- **Layout:** Card row (default), Cross menu, Tile dashboard, or imported ones.
+- **Game icon frames:** Portrait, Landscape, Square, Circle.
+- **Icon size:** Small, Medium, Large.
+- **Background:** the highlighted game's art, your own picture or a plain colour.
+
+**Effects**
+- **Highlight effect:** pop2, Calm or Off.
+- **Glow colour:** match the game, or pick your own.
+- **Dim other games:** On or Off.
+- **Menu sounds:** On or Off, with a volume level.
+
+**Library**
+- **Tabs:** choose and reorder Recent, Favourites and All games.
+- **Game art:** replace a game's picture with your own.
+
+**System**
+- **Quick menu:** choose which shortcuts appear in it.
+- **Start in game mode:** boot to game mode or the desktop.
+- **Reset to default look.**
+
 ### Our own customization system (planned)
 
 Our own version of the idea behind
