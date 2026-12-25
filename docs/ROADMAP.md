@@ -44,6 +44,30 @@ Still to check: the official LineageOS 22.2 download for `foster` dated
 That is the compressed file; the space it takes once installed is larger and has
 not been measured. Measure it on the first build.
 
+### Trimming plan
+
+Build from LineageOS's source and choose what goes into the image, rather than
+deleting things afterwards.
+
+- Leave out LineageOS apps we do not need. Record each one in `docs/PACKAGES.md`.
+- Trim extra languages, sounds, wallpapers and fonts.
+- Remove unused features and drivers, checking them one at a time.
+- Compress the system partition, if the SHIELD build supports it.
+- Measure the size after each cut.
+
+Most of the space is the Android core, the kernel and NVIDIA's hardware drivers,
+which the box needs. Compression and some other space savers can cost speed, and
+gaming performance comes first.
+
+### Install attempts
+
+Start with the 1 GB target. Expect the first install of the final product to fail.
+
+1. **First attempt fails:** scan for errors, bugs and glitches, then fine-tune.
+2. **Second attempt fails:** go back to the drawing board. Scan for errors, bugs
+   and glitches again, fix them, fine-tune what needs it, and build again.
+3. **Third attempt fails:** question whether to raise the target a notch, to 2 GB.
+
 ## Developer mode
 
 A tinkerer's OS: developer mode is on by default, and the user can turn it off.
