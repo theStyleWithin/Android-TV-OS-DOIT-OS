@@ -710,6 +710,8 @@ Videos of the mockup (made-up games):
   account.
 - Everything chosen can be changed later in settings.
 
+![First-run setup mockup](media/first-run-setup.png)
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
