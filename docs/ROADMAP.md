@@ -526,6 +526,48 @@ LineageOS may need extra work for it and for USB port mode.
 
 ![Developer mode settings mockup](media/developer-settings.png)
 
+### About settings (planned)
+
+**This box**
+- **Name:** rename your box.
+- **Model:** which SHIELD it is.
+- **Storage and memory** totals.
+
+**Version**
+- **DO IT OS version.**
+- **Android and LineageOS versions.**
+- **Kernel version and build date.**
+- **Signed by:** whose key signed this build.
+
+**System update**
+- **Update from USB,** see System updates above.
+- **What changed:** notes for the installed version.
+
+**The project**
+- **"Android with a Linux attitude".**
+- **What an open garden is** and the **spirit of DO IT OS,** readable offline.
+- **Source code:** the GitHub repository, with a QR code to open it on a phone.
+- **Licences:** REE for this project's own code; other projects keep theirs.
+- **Credits:** LineageOS and the apps we borrow from.
+
+**Help**
+- **Guides stored on the box,** so they work offline.
+- **Save a report to USB:** version and logs, sent nowhere on its own.
+
+**Power**
+- **Restart.**
+- **Shut down.**
+- **Sleep.**
+
+**Reset**
+- **Factory reset:** asks twice, needs the parent PIN if there are child
+  accounts, and brings back the preinstalled apps.
+- **Child accounts have no factory reset:** it is hidden and cannot be reached
+  from their account.
+
+Still to check: the recovery menu can also wipe the box, outside any account.
+Keeping children out of that needs separate work.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
