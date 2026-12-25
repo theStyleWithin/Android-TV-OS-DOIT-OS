@@ -770,8 +770,23 @@ build.
 **When something goes wrong**
 - **Safe mode:** starts with your added apps and themes off.
 - The default look comes back if a theme or layout breaks the screen.
-- The previous system version can be put back from a USB update file.
+- Go back to an earlier system version (see System versions below).
 - Factory reset is not available to child accounts.
+
+**System versions**
+- **Downgrade system version** is an option.
+- The box stores backups of previous system versions, to revert to whenever you
+  like.
+- No limit on how many times you downgrade, or upgrade again after a downgrade,
+  as long as the file is on the system.
+- Add a version file from USB, or delete a kept one to free space. The running
+  version's file is kept.
+- It asks you to back up first.
+
+Still to check: Android does not normally allow going back. Data written by a newer
+version may not work on an older one, so a downgrade may need a wipe and a
+restore. Test this on the SHIELD. Each kept version is large (the LineageOS
+download alone is about 800 MB), so the list shows the space used.
 
 **When it will not start**
 - **Recovery menu:** restart, install an update file or wipe.
@@ -782,6 +797,8 @@ Still to check: what the SHIELD's recovery allows, including going back to an
 older version, and whether you can return to NVIDIA's original software.
 
 ![Backup and recovery mockup](media/backup-recovery.png)
+
+![System versions mockup](media/system-versions.png)
 
 ### Main settings screen (planned)
 
