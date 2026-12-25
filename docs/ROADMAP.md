@@ -108,6 +108,10 @@ Deck's.
 Still to check: performance profiles, frame limits and save states need testing
 on the Shield, and save states depend on each emulator.
 
+The mockup shows the menu over a sample game:
+
+![Quick access menu mockup](media/quick-access.png)
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
