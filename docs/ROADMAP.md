@@ -227,6 +227,40 @@ The mockup shows a sample RedMagic controller acting as Nintendo:
 
 ![Controllers and Bluetooth settings mockup](media/controller-settings.png)
 
+### Display and sound settings (planned)
+
+**Picture**
+- **Resolution:** Auto, 4K, 1080p, 720p.
+- **Refresh rate:** Auto or a fixed rate.
+- **Match the content:** switch rate to suit the video.
+- **HDR:** Auto or Off.
+- **Screen fit:** shrink the picture if the TV cuts off the edges.
+- **Colour:** brightness and warmth, plus a night mode.
+
+**Sound**
+- **Output:** HDMI, Bluetooth or USB.
+- **Volume.**
+- **Speaker setup:** stereo or surround, with a test tone.
+- **Surround passthrough:** send sound untouched to a receiver.
+- **Audio delay:** fix sound that is out of step with the picture.
+- **Menu sounds:** On or Off.
+
+**TV control**
+- **HDMI-CEC:** let the TV remote control the box.
+- **Turn the TV on and off with the box.**
+
+**Gaming**
+- **Game display mode:** favour speed over picture extras.
+- **Per-game resolution:** run a heavy game lower for smoother play.
+
+**Power**
+- **Screen saver:** choose one, or none.
+- **Sleep after:** never, or a set time.
+
+Still to check: 4K, HDR and surround depend on NVIDIA's hardware support in
+LineageOS, so test them on the Shield before promising them. NVIDIA's AI
+upscaling is not planned.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
