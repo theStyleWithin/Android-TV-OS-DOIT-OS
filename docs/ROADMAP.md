@@ -60,6 +60,21 @@ the user.
 
 Steam's own interface does not run natively on the Shield, so this is our own.
 
+### Console-style layouts
+
+Ultra customizable: pick your favourite console's interface and game mode takes
+on that look.
+
+- A layout changes the whole arrangement, not only the colours.
+- Switch layouts from the quick menu without restarting.
+- Start with two or three, such as a card row, a cross menu and a tile
+  dashboard, with our own art and sounds.
+- People can make and share more.
+
+**Build this early.** Keep games, settings and the quick menu separate from the
+look, so a new layout only changes what you see. Adding this later would mean
+rebuilding much of game mode.
+
 ## Apps
 
 All preinstalled apps should be installed as ordinary apps on first boot, so they
@@ -122,7 +137,7 @@ project writes itself. Each forked project goes in its own repository.
 | 1. First boot | Build the LineageOS tablet variant of `foster` and run it | It boots; controller, Wi-Fi, sound and video work |
 | 2. Clean-up and apps | Check apps and network traffic; removable apps; stores | Everything has a reason to be there and can be uninstalled |
 | 3. Desktop | Taskbar, app menu, windows, themes | It works with mouse, keyboard and controller |
-| 4. Game mode | Library, quick menu, switching | It can be used with a controller alone |
+| 4. Game mode | Switchable layouts from the start; library, quick menu, switching | It can be used with a controller alone, in at least two layouts |
 | 5. Gaming performance | Measure against plain LineageOS and tune | At least as good |
 | 6. Sharing | Releases, own updater, install guide | A stranger can install and fork it |
 
