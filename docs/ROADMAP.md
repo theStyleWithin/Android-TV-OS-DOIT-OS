@@ -524,6 +524,8 @@ Still to check: NVIDIA's own developer options, read from the author's SHIELD
 before flashing. Processor mode is from memory of the stock software, and
 LineageOS may need extra work for it and for USB port mode.
 
+![Developer mode settings mockup](media/developer-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
