@@ -842,6 +842,48 @@ SHIELD.
 
 ![Keyboard mockup](media/keyboard.png)
 
+### Notifications (planned)
+
+**Where they show**
+- A small pop-up in a corner.
+- A list in quick access (game mode).
+- A bell in the taskbar (desktop mode).
+
+**Bell sound**
+- The bell's sound is customizable: use your own MP3.
+- Pick the file from storage or a USB drive, hear it before saving, and go back
+  to the default at any time.
+
+**While you play**
+- Quiet by default in games: they wait in the list.
+- Low controller battery and storage full still show.
+- A Do not disturb switch in quick access.
+
+**Control**
+- Turn notifications on or off per app.
+- Choose the corner, how long pop-ups stay, and sound on or off.
+- Clear one or clear all.
+
+**Privacy and accounts**
+- Each account sees only its own.
+- Hide message text, showing just the app name.
+- Nothing shows on the lock screen unless you turn it on.
+- Child accounts: parents choose which apps can notify.
+
+**No ads**
+- Nothing from us pushes ads or news.
+- No Google push service, so some apps may only notify while open or running in
+  the background, and some not at all.
+
+**What the system tells you**
+- A screenshot or recording was saved.
+- A download or backup finished.
+- A controller connected.
+- A USB drive with an update file was plugged in.
+
+Still to check: whether the TV build shows Android's notification list properly,
+or we need to build our own.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
