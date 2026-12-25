@@ -117,8 +117,39 @@ the user.
 ![Taskbar mockup](media/taskbar.png)
 
 **App menu**
-- Search by typing, favourites, categories and recent apps.
-- Power options and switch account.
+
+*Opening it.* The **DO IT** button or the Windows/Super key. It opens from the
+taskbar; Esc or clicking outside closes it.
+
+*Layout.*
+- Search bar at the top, already active, so you can just type.
+- Categories down the left: Favourites, All apps, Games, Internet, Media, Tools,
+  Settings, Recent.
+- Apps on the right.
+- Account and power along the bottom.
+
+*Search.*
+- Finds apps, settings and your files.
+- Enter opens the top result.
+- Stays on the box; no web results.
+
+*For each app (right-click).*
+- Open, or open in a new window.
+- Pin to taskbar, add to desktop, add to favourites.
+- App info, hide, uninstall.
+
+*Options.*
+- View as Grid or List.
+- Size: Compact, Normal or Full screen.
+- Make and rename your own categories.
+
+*Power:* lock, switch account, game mode, sleep, restart, shut down.
+
+*Controller:* D-pad to move, shoulder buttons to change category, on-screen
+keyboard for search.
+
+*Accounts.* Each account has its own favourites and hidden apps. Child accounts
+see only allowed apps, and cannot uninstall unless a parent allows it.
 
 **Windows**
 - Drag, resize, minimise, maximise and close.
