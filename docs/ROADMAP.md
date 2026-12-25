@@ -934,6 +934,39 @@ rate.
 
 ![Task monitor mockup](media/task-monitor.png)
 
+### Accessibility (planned)
+
+**Seeing**
+- Text size and whole-screen scaling.
+- High contrast and bold text.
+- Colour blind filters.
+- A magnifier you can toggle from a controller shortcut.
+- Screen reader and spoken menus.
+
+**Hearing**
+- Subtitles: size, colour and background.
+- Mono audio and left/right balance.
+- On-screen flash when the bell rings.
+
+**Controls**
+- Remap any button; one-handed layouts.
+- Sticky keys and hold-instead-of-tap timing.
+- Stick dead zone and a slower pointer.
+- Voice control: later, if it can run fully offline.
+
+**Calm and focus**
+- Reduce motion, which turns off the shine and Pop2 effects.
+- A No flashing option. It also keeps the bell flash off.
+- Quiet mode for sounds and pop-ups.
+
+**Where it lives**
+- A page in settings, plus a shortcut in quick access.
+- Offered in first-run setup, before anything else.
+- Saved per account.
+
+Still to check: which screen reader and voice can run offline. Android's usual
+one is TalkBack. They count against the 1 GB target, so they could be optional.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
