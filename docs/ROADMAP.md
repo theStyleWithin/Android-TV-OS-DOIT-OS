@@ -263,6 +263,60 @@ upscaling is not planned.
 
 ![Display and sound settings mockup](media/display-settings.png)
 
+### Accounts settings (planned)
+
+Built around offline, local accounts.
+
+**Your account**
+- **Name and picture.**
+- **Screen lock:** none, PIN or password.
+- **Switch user.**
+
+**People on this box**
+- **Add a user:** just a name and picture. No email, phone or card.
+- **Up to 8 users.**
+- **Guest:** temporary, wiped when they leave.
+- **Child account:** choose which apps and games they can use.
+- **Delete a user** and everything of theirs.
+
+**Click a user** and a drop-down list appears with three options:
+- **Open:** selects this account and opens it. It becomes the active sandbox,
+  separate from the other accounts.
+- **Hide:** hides this user and adds them to a hidden users list. Hidden users
+  also have the option to blur their name and profile image.
+- **Eject account:** works like Eject account in Anti-Social.
+  1. Saves everything of that account to a file.
+  2. Checks that the file reads back. If saving or checking fails, nothing is
+     removed.
+  3. Asks you to confirm you have the file, then removes the account from the
+     box.
+  It is not a delete: importing the file brings the account back, on this box or
+  another. The file is not encrypted, so keep it somewhere safe. The screen lock
+  is not saved and can be set again on import.
+
+**What each person keeps to themselves**
+- Apps, game saves and settings.
+- Game mode look: layout, icon frames and highlight effect.
+- Controller profiles.
+
+**Sharing**
+- **Shared games folder:** one copy of a game, separate saves.
+- **Guest can play my games:** On or Off.
+
+**Signing in**
+- **Pick a user at startup,** or go straight in as one person.
+- **Online accounts are optional:** added inside the apps that need them, like
+  GitHub, and never required to use the box.
+
+**Your data**
+- **Back up to a USB drive** and restore.
+- **Move your account** to another DO IT OS box.
+
+Still to check: child accounts, the shared games folder, hiding users and saving
+a whole account to a file go beyond what Android gives for free. Android does
+not normally let the first (owner) account be removed, and some apps block
+saving their data.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
