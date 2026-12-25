@@ -35,8 +35,8 @@ This is a plan. Nothing here has been built or run on a device yet.
 **Goal:** the whole vision here, working and playable, in no more than **1 GB** installed.
 
 - The SHIELD has limited storage, so every part has to earn its space.
-- Count the OS and the apps that come with it. Games, saves and recordings are not
-  counted.
+- Count the OS and the apps that come with it. Games, saves, recordings and kept
+  system versions are not counted; show the space they use.
 - Record the size of each release, and of each thing added.
 
 Still to check: the official LineageOS 22.2 download for `foster` dated
@@ -218,7 +218,7 @@ child account.
 ![Desktop mockup](media/desktop.png)
 
 **Included tools**
-- File manager, our own terminal, settings and a task monitor to see and close
+- Doit explorer, our own terminal, settings and a task monitor to see and close
   what is running.
 
 **Customizing**
@@ -230,7 +230,9 @@ see-through or glass), square or rounded corners.
 - Icon packs and swappable launchers.
 - Fonts and text size.
 - Mouse pointer style and size.
-- Sounds for startup, notifications and clicks, each can be off.
+- Sounds for startup, notifications and clicks, each can be off. See also the
+  bell in [Notifications](#notifications-planned) and menu sounds in
+  [Display and sound](#display-and-sound-settings-planned).
 - Animations: bubbly, calm or off.
 
 *Layouts.*
@@ -278,7 +280,7 @@ well, and with 2 or 3 GB of memory only a few windows are likely to stay running
 
 - Full screen and controller-first.
 - Game library and recent games.
-- Quick menu for performance profile, brightness, Bluetooth and Wi-Fi.
+- A [quick access menu](#quick-access-menu-planned).
 - One button to switch between game mode and the desktop.
 - Visual effects pared back while a game runs.
 
@@ -304,7 +306,7 @@ Deck's.
 **Performance**
 - **Profile:** maximum speed, balanced or quiet.
 - **Frame rate limit.**
-- **Performance overlay:** off, frame rate only, or everything.
+- **Performance overlay:** see [Performance settings](#performance-settings-planned).
 - **Save for this game.**
 
 **Controller**
@@ -324,7 +326,7 @@ Deck's.
 **Make it yours**
 - **Choose which tiles appear** and their order.
 - **Add community tiles** through our own customization system.
-- **Child accounts** only see volume, controller and close game.
+- **Child accounts** see volume, controller, accessibility and close game.
 
 Still to check: performance profiles, frame limits and save states need testing
 on the Shield, and save states depend on each emulator.
@@ -594,7 +596,7 @@ only the games they are allowed to play.
 - **Start in:** game mode (default), desktop, or whichever you used last.
 - **Child accounts:** a parent chooses whether the desktop is allowed.
 
-The desktop in this mockup is a placeholder; desktop mode is not designed yet.
+The desktop in this mockup is a placeholder; see [Desktop design](#desktop-design).
 
 ![Desktop switching mockup](media/desktop-switch.png)
 
@@ -691,14 +693,14 @@ Videos of the mockup (made-up games):
 - The system is first flashed from a computer; then setup appears.
 
 **Steps**
-1. **Welcome:** language and a large text option.
+1. **Welcome:** language.
 2. **Accessibility:** large text, high contrast, screen reader and reduce motion,
    before anything else.
 3. **Controller:** pair it; the SHIELD remote or a USB keyboard also works.
 4. **Screen:** resolution, and fit the picture to your TV.
 5. **Internet:** Wi-Fi, Ethernet or **Stay offline**, offered as a normal choice.
 6. **Date and time:** set by hand if offline.
-7. **Account:** name, picture and optional PIN, no email.
+7. **Account:** name, picture and optional lock, no email.
 8. **Start in:** game mode or desktop.
 9. **Look:** icon shape and highlight effect.
 10. **Apps:** untick any preinstalled app you do not want.
@@ -723,14 +725,15 @@ Videos of the mockup (made-up games):
 - With one account and no PIN, the box goes straight in.
 
 **Unlocking**
-- A PIN typed on screen, or a button pattern on the controller. A keyboard works
-  too.
+- Your choice: none, a PIN, a password, or a button pattern on the controller.
+  A keyboard works too.
 - After 5 wrong tries there is a wait that gets longer.
 
 **The lock screen**
 - Clock and date over your wallpaper.
 - Sleep, restart and shut down.
-- Notification text is hidden by default.
+- Notifications do not show unless you turn them on, and you can still hide
+  their text.
 
 **When it locks**
 - After waking from sleep.
@@ -922,8 +925,8 @@ an Android version can, rather than an Android-style file manager.
 - What is running, with memory and processor use for each.
 - Close or force stop an app.
 - Total memory, processor, storage and temperature.
-- A small overlay during games: frame rate, processor and temperature (off by
-  default).
+- The game overlay, as set in
+  [Performance settings](#performance-settings-planned).
 - See which apps start at boot, and turn them off.
 - Developer view: the process list, only with developer mode on.
 - Child accounts: view only.
@@ -1016,7 +1019,7 @@ Sections down the left, the chosen section's options on the right:
 - **Controllers and Bluetooth:** pairing and button mapping.
 - **Display and sound:** resolution, HDMI-CEC, audio output.
 - **Notifications:** pop-ups, bell sound, privacy, per-app control.
-- **Accounts:** local users, up to 8, no sign-in or email, optional PIN.
+- **Accounts:** local users, up to 8, no sign-in or email, an optional lock.
 - **Apps:** installed apps, F-Droid and Obtainium, default apps.
 - **Storage:** internal storage and USB drives, Doit explorer and task monitor.
 - **Privacy and security:** app permissions, unknown apps, private DNS.
@@ -1159,7 +1162,7 @@ Built around offline, local accounts.
 
 **Your account**
 - **Name and picture.**
-- **Screen lock:** none, PIN or password.
+- **Screen lock:** none, PIN, password or button pattern.
 - **Switch user.**
 
 **People on this box**
@@ -1169,35 +1172,8 @@ Built around offline, local accounts.
 - **Child account:** choose which apps and games they can use.
 - **Delete a user** and everything of theirs.
 
-**Child account limits** (parental controls)
-
-*How many*
-- **App limit:** the parent sets how many apps the child can install.
-- **Storage limit:** a cap on how much space the child can fill.
-
-*What kind*
-- **Allow or block by category,** for example games allowed, social media
-  blocked.
-- **Ask a parent:** the child requests an app and a parent approves it with
-  their PIN.
-- **Unknown apps wait for approval:** if the box cannot tell what an app is, it
-  does not install.
-
-*Installing from a file*
-- A child can pick an APK from storage or USB. It waits on standby and is not
-  installed until a parent approves it with their PIN.
-- Once approved, it installs and the child can play it.
-- If the parent says no, it is never installed.
-
-*No side doors*
-- The rules apply to every way of installing: F-Droid, Droid-ify, Obtainium,
-  GitHub, USB and files.
-- Only a parent can change or turn off the limits.
-
-Still to check: this needs our own code on top of Android. Apps do not reliably
-say what kind they are, so we would likely keep our own category list that
-parents can correct. Blocking a social media app does not block its website;
-that needs the browser blocked or website filtering.
+**Child account limits** are all in one place, under
+[Privacy and security](#privacy-and-security-settings-planned).
 
 **Click a user** and a drop-down list appears with three options:
 - **Open:** selects this account and opens it. It becomes the active sandbox,
@@ -1211,8 +1187,8 @@ that needs the browser blocked or website filtering.
   3. Asks you to confirm you have the file, then removes the account from the
      box.
   It is not a delete: importing the file brings the account back, on this box or
-  another. The file is not encrypted, so keep it somewhere safe. The screen lock
-  is not saved and can be set again on import.
+  another. You can give the file a password; without one, keep it somewhere safe.
+  The screen lock is not saved and can be set again on import.
 
 **What each person keeps to themselves**
 - Apps, game saves and settings.
@@ -1312,8 +1288,7 @@ The mockup shows sample apps, one with the drop-down list open:
 - **Nothing is deleted on its own:** you pick what goes.
 
 **Files**
-- **A built-in file manager** that works with a controller: copy, move, delete
-  and unzip.
+- **Doit explorer** handles files, see [Doit explorer](#doit-explorer-planned).
 
 Still to check: using a USB drive as extra app space and network shares need
 testing on the Shield. SD cards apply only where a model or adapter can read
@@ -1328,15 +1303,30 @@ The mockup shows sample drives, one with the drop-down list open:
 **Parental controls** (locked behind a parent PIN). The Child account option
 under Accounts opens this screen, so the rules live in one place.
 - **Pick a child account** to set its rules.
-- **App limit and storage limit.**
-- **Allowed kinds of apps,** for example games yes, social media no.
-- **Ask a parent** before anything new installs; unknown apps wait for approval.
+- **App limit:** how many apps the child can install.
+- **Storage limit:** a cap on how much space the child can fill.
+- **Allow or block by category,** for example games yes, social media no.
+- **Ask a parent:** the child requests an app and a parent approves it with their
+  PIN. If the box cannot tell what an app is, it waits for approval.
 - **Website blocking,** so a blocked app's website is blocked too.
 - **Screen time:** daily hours and a bedtime.
 - **Approved games just work:** a child can play any game a parent has approved.
-  An APK the child picks waits on standby until then.
-- **No side doors:** child accounts cannot use developer mode, computer
-  debugging or factory reset, or install anything without approval.
+
+*Installing from a file*
+- A child can pick an APK from storage or USB. It waits on standby and is not
+  installed until a parent approves it with their PIN.
+- Once approved, it installs and the child can play it.
+- If the parent says no, it is never installed.
+
+*No side doors*
+- The rules apply to every way of installing: F-Droid, Droid-ify, Obtainium,
+  GitHub, USB and files.
+- Child accounts cannot use developer mode, computer debugging or factory reset.
+- Only a parent can change or turn off the limits.
+
+Still to check: this needs our own code on top of Android. Apps do not reliably
+say what kind they are, so we would likely keep our own category list that
+parents can correct.
 
 **App permissions**
 - **See which apps** can use the microphone, camera, location and files.
@@ -1403,10 +1393,12 @@ Defaults are in [Developer mode](#developer-mode).
 **From the SHIELD**
 - **Stay awake:** stops the box sleeping.
 - **USB port mode:** normal drives and controllers, or connect to a computer.
-- **Processor mode:** maximum performance or power saving.
+- **Processor speed:** not set here. It links to the Profile in
+  [Performance settings](#performance-settings-planned), so there is one control.
 
 **Tinkering**
-- **Performance overlay:** frame rate, processor, memory and temperature.
+- **Performance overlay:** shortcut to the same one in
+  [Performance settings](#performance-settings-planned).
 - **Animation speed.**
 - **Running services.**
 - **Logs:** view them and save to USB.
@@ -1419,8 +1411,7 @@ Defaults are in [Developer mode](#developer-mode).
 - **Reset developer settings** in one press.
 
 Still to check: NVIDIA's own developer options, read from the author's SHIELD
-before flashing. Processor mode is from memory of the stock software, and
-LineageOS may need extra work for it and for USB port mode.
+before flashing. LineageOS may need extra work for USB port mode.
 
 ![Developer mode settings mockup](media/developer-settings.png)
 
@@ -1482,7 +1473,8 @@ Found in Settings, UI interface settings, Game mode UI settings.
 - **Highlight effect:** pop2, Calm or Off.
 - **Glow colour:** match the game, or pick your own.
 - **Dim other games:** On or Off.
-- **Menu sounds:** On or Off, with a volume level.
+- **Menu sounds:** On or Off, with a volume level. The same setting as in Display
+  and sound.
 
 **Library**
 - **Tabs:** choose and reorder Recent, Favourites and All games.
@@ -1536,7 +1528,7 @@ launcher and keyboard become removable once another is installed.
 
 | App | Purpose | Status |
 |---|---|---|
-| F-Droid | App store | Wanted |
+| F-Droid | App store | Preinstalled |
 | GitHub's Android app | Find and get open-source software; needs a GitHub account | Preinstalled |
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
@@ -1612,11 +1604,12 @@ project writes itself. Each forked project goes in its own repository.
 |---|---|---|
 | 0. Groundwork (done) | Layout, licence, fork docs, first hardening | On `main` |
 | 1. First boot | Build LineageOS for `foster` and run it | It boots; controller, Wi-Fi, sound and video work |
-| 2. Clean-up and apps | Check apps and network traffic; removable apps; stores | Everything has a reason to be there and can be uninstalled |
-| 3. Desktop | Taskbar, app menu, windows, themes | It works with mouse, keyboard and controller |
-| 4. Game mode | Switchable layouts from the start; library, quick menu, switching | It can be used with a controller alone, in at least two layouts |
+| 2. Clean-up and apps | Check apps and network traffic; removable apps; stores; keyboard, terminal, Doit explorer and task monitor | Everything has a reason to be there and can be uninstalled |
+| 3. Desktop | Taskbar, app menu, windows, themes, notifications | It works with mouse, keyboard and controller |
+| 4. Game mode | Switchable layouts from the start; library, quick menu, switching, parental controls | It can be used with a controller alone, in at least two layouts |
 | 5. Gaming performance | Measure against plain LineageOS and tune | At least as good |
-| 6. Sharing | Releases, USB update files, install guide | A stranger can install and fork it |
+| 6. Sharing | Releases, USB update files, backup and recovery, install guide | A stranger can install and fork it |
+| 7. Comfort | Accessibility, languages, date and time, first-run setup | Someone new can set it up their own way |
 
 ## Things to check
 
@@ -1628,6 +1621,5 @@ project writes itself. Each forked project goes in its own repository.
 
 ## Open questions
 
-- Separate user profiles with their own saves, or one shared setup with guests?
 - Gaming focus: native Android games, emulation, or PC streaming?
 - Theme, colours or mascot?
