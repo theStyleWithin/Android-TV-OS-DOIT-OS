@@ -64,6 +64,50 @@ the user.
 
 Steam's own interface does not run natively on the Shield, so this is our own.
 
+### Quick access menu (planned)
+
+Slides in from the right over whatever you are playing, a bit like the Steam
+Deck's.
+
+**Opening it**
+- **Hold the Home button,** or a button combo you choose.
+- **The same press closes it,** and you are straight back in the game.
+
+**Quick**
+- **Volume and brightness** (brightness dims the picture; the box cannot control
+  the TV's backlight).
+- **Wi-Fi, Bluetooth and Offline mode.**
+- **Screenshot and screen recording.**
+- **Sleep, restart, shut down.**
+
+**Performance**
+- **Profile:** maximum speed, balanced or quiet.
+- **Frame rate limit.**
+- **Performance overlay:** off, frame rate only, or everything.
+- **Save for this game.**
+
+**Controller**
+- **Battery and player number.**
+- **Act as:** Xbox, PlayStation, Nintendo and so on.
+- **Button mapping** for this game.
+
+**Game**
+- **Save and load state,** where the emulator supports it.
+- **Switch game** from recent ones.
+- **Close game.**
+
+**Look**
+- **Switch layout** without restarting.
+- **Highlight effect and icon frames.**
+
+**Make it yours**
+- **Choose which tiles appear** and their order.
+- **Add community tiles** through our own customization system.
+- **Child accounts** only see volume, controller and close game.
+
+Still to check: performance profiles, frame limits and save states need testing
+on the Shield, and save states depend on each emulator.
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
