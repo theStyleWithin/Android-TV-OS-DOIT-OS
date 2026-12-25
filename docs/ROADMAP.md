@@ -486,6 +486,44 @@ Still to check: applying a signed file from USB on the Shield, through recovery
 or a settings screen. Because nothing is pushed to the box, owners need to look
 for security fixes themselves.
 
+### Developer mode settings (planned)
+
+A mix of LineageOS's developer options and the SHIELD TV's original ones.
+Defaults are in [Developer mode](#developer-mode).
+
+**Main switch**
+- **Developer options:** On by default, can be turned off.
+- **No tapping the build number seven times** to unlock it.
+
+**Debugging** (all off until you turn it on)
+- **USB debugging.**
+- **Network debugging:** shows the box's IP address and port on screen, like the
+  SHIELD.
+- **Rooted debugging** (from LineageOS).
+- **Forget all paired computers.**
+
+**From the SHIELD**
+- **Stay awake:** stops the box sleeping.
+- **USB port mode:** normal drives and controllers, or connect to a computer.
+- **Processor mode:** maximum performance or power saving.
+
+**Tinkering**
+- **Performance overlay:** frame rate, processor, memory and temperature.
+- **Animation speed.**
+- **Running services.**
+- **Logs:** view them and save to USB.
+- **Restart menu:** restart to recovery or bootloader.
+- **Terminal:** shortcut to our own terminal.
+
+**Safety**
+- **Child accounts cannot open this page.**
+- **Plain warnings** before anything that could break the box.
+- **Reset developer settings** in one press.
+
+Still to check: NVIDIA's own developer options, read from the author's SHIELD
+before flashing. Processor mode is from memory of the stock software, and
+LineageOS may need extra work for it and for USB port mode.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
