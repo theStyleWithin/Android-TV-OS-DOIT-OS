@@ -212,6 +212,8 @@ Still to check: replay records the whole time you play, so it is the feature mos
 likely to slow a game, and its constant writing adds storage wear. A rough
 estimate at 1080p is 45 MB for 30 seconds. Measure all of it on the Shield.
 
+![Instant replay mockup](media/instant-replay.png)
+
 #### Video trimmer and editor (planned)
 
 The game menu opens it as its own screen, built to be used with a controller.
