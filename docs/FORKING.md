@@ -77,12 +77,16 @@ the time, the want-to and a computer that can build it.
 
 The project author would love to see what you make with DOIT OS. But what you do
 on your own time is your business. You don't need to ask, tell, show off or brag.
-**Apart from keeping the licence notice when you share the project author's files,
-you owe the project author nothing.**
+**You can do what you want without thanking the project author for anything. Just
+have a blast!**
 
-You can say your project is based on DOIT OS. Just don't say the project author
-endorses it. It's nothing against your project: the project author just doesn't
-endorse projects, and you still don't need permission.
+You should say your project is based on DOIT OS. That's not paying credit, just
+saying where it came from. **Apart from that and keeping the licence notice when
+you share the project author's files, you owe the project author nothing.**
+
+Just don't say the project author endorses your project. It's nothing against it:
+the project author just doesn't endorse projects, and you still don't need
+permission.
 
 If the project author comes across your project, they'll look on their own terms.
 They like to be left alone and owe nobody anything, so keep your distance and
