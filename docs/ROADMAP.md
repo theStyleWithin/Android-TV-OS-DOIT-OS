@@ -84,10 +84,35 @@ the user.
 ## Desktop design
 
 **Taskbar**
-- Bottom panel by default: app menu on the left, pinned and running apps in the
-  middle, clock, network, volume and Bluetooth on the right.
-- Move it to any edge, resize it, auto-hide it or reorder it.
+
+*Left: app menu button.* Click it, or press the Windows/Super key.
+
+*Middle: apps.*
+- Pinned apps stay put; running ones get an underline.
+- Click to open, click again to minimise.
+- Right-click to pin, open a new window or close.
+- Drag to reorder.
+- Several windows of one app group into one icon.
 - Hover or highlight an app to see a preview of its window.
+- A game left paused shows here, ready to resume.
+
+*Right: tray.*
+- Volume, Wi-Fi, Bluetooth and USB drives, with safe eject.
+- Notifications, with a Do not disturb switch.
+- Account picture, to switch users.
+- Clock, which opens a calendar.
+- **Game mode** button.
+
+*Far corner:* show desktop.
+
+*Options.*
+- **Position:** bottom (default), top, left or right.
+- **Size:** Small, Medium or Large.
+- **Auto-hide:** off by default.
+- **Look:** solid, see-through or glass, to match your game mode style.
+- **Lock the taskbar** so it cannot be moved by accident.
+
+*Controller:* a button jumps to the taskbar, then the D-pad moves along it.
 
 **App menu**
 - Search by typing, favourites, categories and recent apps.
