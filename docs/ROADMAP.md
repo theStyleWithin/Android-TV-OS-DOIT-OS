@@ -78,7 +78,8 @@ interface is eye candy: your games and settings stay the same underneath.
 
 ### Card row highlight effect: "pop2" (chosen look)
 
-What happens to the game you highlight with the joystick:
+Every game in the card row gets it, one at a time, as you highlight it with the
+joystick. Each glows in its own colour:
 
 - The card grows and pulses like a heartbeat, with a glow in the game's colour.
 - The other cards dim.
