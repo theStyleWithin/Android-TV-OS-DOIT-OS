@@ -139,6 +139,32 @@ Sections down the left, the chosen section's options on the right:
 
 ![Main settings mockup](media/main-settings.png)
 
+### Network and internet settings (planned)
+
+**Connection**
+- **Wi-Fi:** on or off, pick a network, saved networks, forget a network.
+- **Ethernet:** status, automatic or manual address.
+- **Network info:** IP address, signal strength, speed.
+
+**Offline first**
+- **Offline mode:** one switch that turns off Wi-Fi and Ethernet.
+- **Network access per app:** block any app from the internet.
+
+**Privacy**
+- **Private DNS:** Automatic, a server you choose, or Off.
+- **Network time:** `time.cloudflare.com`, or your own server.
+- **Connection check:** the box's "am I online?" ping; keep it, change the
+  server or turn it off.
+- **Random Wi-Fi address:** On or Off.
+
+**Advanced**
+- **VPN:** add and connect.
+- **Proxy:** off or manual.
+
+Still to check: which of these LineageOS already provides on the Shield. Per-app
+blocking and the connection check get measured first, see
+[NETWORK.md](NETWORK.md) and [HARDENING.md](HARDENING.md).
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
