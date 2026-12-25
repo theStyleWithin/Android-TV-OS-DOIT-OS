@@ -90,6 +90,21 @@ Start with the 1 GB target. Expect the first install of the final product to fai
    and glitches again, fix them, fine-tune what needs it, and build again.
 3. **Third attempt fails:** question whether to raise the target a notch, to 2 GB.
 
+## Lightweight goal
+
+**Aim:** a light operating system that is not demanding on the hardware. Android
+itself takes a good share of memory, so light means adding as little as possible
+on top.
+
+- **Run less in the background:** only start what you are using.
+- **Let games have the box:** pause the desktop, widgets and effects while you
+  play.
+- **Keep the eye candy optional:** glass, pop2 and live wallpapers can be turned
+  down or off.
+- **Choose small apps:** check the cost of anything preinstalled.
+- **Measure against plain LineageOS:** memory and processor use. If we make it
+  heavier or slower, fix it or cut it.
+
 ## Developer mode
 
 A tinkerer's OS: developer mode is on by default, and the user can turn it off.
