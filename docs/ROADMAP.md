@@ -1581,6 +1581,8 @@ To check:
 - Alias Maker is a desktop Linux program, so its features need rewriting for
   Android.
 
+![Terminal mockup](media/terminal.png)
+
 ## Building on other projects
 
 We borrow open-source code and rebuild our own versions where that is faster.
