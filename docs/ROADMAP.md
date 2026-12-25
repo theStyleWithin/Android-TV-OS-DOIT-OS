@@ -1365,6 +1365,15 @@ Still to check: this needs our own code on top of Android. Apps do not reliably
 say what kind they are, so we would likely keep our own category list that
 parents can correct.
 
+*Gaps to improve.* Planned for after testing, once we see how things work.
+- **Bypassing:** with an unlocked bootloader, a child with a computer and some
+  know-how could get around the limits.
+- **Age ratings:** none are planned yet, so nothing says what suits what age.
+- **Sorting apps:** apps do not reliably say what they are, so the category list
+  has to be kept right.
+- **Our own code:** it needs careful testing, including by someone trying to break
+  it.
+
 **App permissions**
 - **See which apps** can use the microphone, camera, location and files.
 - **Network access per app:** block any app from the internet.
