@@ -90,10 +90,6 @@ Proposed: a layout is a folder that describes what goes where, with its art,
 sounds and colours, and runs no code of its own, so a downloaded one cannot snoop
 or break the box. Full plugins could come later, off until the user turns them on.
 
-First mockups (web previews, not the Android interface):
-[game mode layouts](https://claude.ai/artifact/1ihXPiF3aexPgurzYdVz8n). Private
-unless the author shares it.
-
 Styles wanted:
 
 | Maker | Consoles |
