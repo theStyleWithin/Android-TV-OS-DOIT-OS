@@ -129,7 +129,8 @@ The mockup shows the menu over a sample game:
 **Where it goes**
 - A **Screenshots** gallery on the box, sorted by game.
 - Each account keeps its own.
-- Saved as a picture file, at the screen's resolution.
+- Saved at the screen's resolution, as **PNG** (default, no quality lost) or
+  **JPG** (smaller file).
 - Nothing uploads on its own.
 
 **Faster ways**
@@ -137,6 +138,7 @@ The mockup shows the menu over a sample game:
 - Hold it to start a screen recording instead.
 
 **Choices in settings**
+- **Save as:** PNG or JPG, also changeable from the preview.
 - **Flash and sound:** On or Off.
 - **Where to save:** box or USB drive.
 
