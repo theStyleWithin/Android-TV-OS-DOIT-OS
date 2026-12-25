@@ -57,7 +57,7 @@ launcher and keyboard become removable once another is installed.
 | App | Purpose | Status |
 |---|---|---|
 | F-Droid | App store | Wanted |
-| GitHub's Android app | Wanted by the author | See open questions |
+| GitHub's Android app | Find and get open-source software; needs a GitHub account | Preinstalled |
 | "foss" | Wanted by the author | See open questions |
 | Obtainium | Installs apps from GitHub releases, no account | Proposed |
 | Moonlight | Streams games from your own PC | Proposed |
@@ -104,8 +104,6 @@ project writes itself. Each forked project goes in its own repository.
 
 - Which app is "foss"? Possibly the [Fossify](https://github.com/FossifyOrg)
   set of basic apps.
-- GitHub's own app is proprietary and needs a GitHub account. Include it anyway,
-  use Obtainium instead, or offer both?
 - Separate user profiles with their own saves, or one shared setup with guests?
 - Gaming focus: native Android games, emulation, or PC streaming?
 - Theme, colours or mascot?
