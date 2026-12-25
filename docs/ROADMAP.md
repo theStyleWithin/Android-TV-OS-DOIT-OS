@@ -802,9 +802,8 @@ older version, and whether you can return to NVIDIA's original software.
 
 ### On-screen keyboard (planned)
 
-**FUTO Keyboard** is the built-in, preinstalled keyboard. The controller typing,
-terminal keys and theming below are what we want from it; anything it lacks we
-would add.
+A built-in keyboard is preinstalled; which one is not chosen yet. The controller
+typing, terminal keys and theming below are what we want from it.
 
 **When it shows**
 - Automatically when you select a text box.
@@ -835,13 +834,11 @@ would add.
 - Swap in another keyboard app and remove ours.
 - Child accounts cannot add keyboards unless allowed.
 
-Still to check:
-- Size: third-party listings put it at about 134 to 164 MB, a real part of the
-  1 GB target. Extra languages and dictionaries stay optional.
-- Its licence: sources disagree, and some name FUTO Source First rather than an
-  open-source licence. Read the licence file to see what we may change and share.
-- That it asks for no internet permission.
-- How well it works with a controller on the SHIELD.
+Still to check: which keyboard to build on, its size and licence, that it asks
+for no internet permission, and how well it works with a controller on the
+SHIELD.
+
+![Keyboard mockup](media/keyboard.png)
 
 ### Main settings screen (planned)
 
@@ -1365,7 +1362,6 @@ launcher and keyboard become removable once another is installed.
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Preinstalled |
-| [FUTO Keyboard](https://github.com/futo-org/android-keyboard) | On-screen keyboard | Built in, preinstalled |
 
 **Zero emulators** come with the box, in the spirit of DO IT OS. You add your own
 in your own time.
