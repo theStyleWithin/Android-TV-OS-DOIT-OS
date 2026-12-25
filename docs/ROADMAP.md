@@ -154,10 +154,35 @@ see only allowed apps, and cannot uninstall unless a parent allows it.
 ![App menu mockup](media/app-menu.png)
 
 **Windows**
-- Drag, resize, minimise, maximise and close.
-- Snap to halves and quarters.
-- Alt+Tab to switch.
-- Virtual desktops.
+
+*Title bar.* App icon and name; minimise, maximise and close. Double-click to
+maximise.
+
+*Moving and sizing.*
+- Drag the title bar to move; drag edges or corners to resize.
+- Snap to halves and quarters by dragging to an edge or corner.
+- Windows remember their size and place.
+
+*Switching.*
+- Alt+Tab, with a preview of each window.
+- Overview: see every open window at once.
+- Show desktop in the taskbar corner.
+
+*Virtual desktops.* Up to 4, and a window can be sent to another one.
+
+*Right-click the title bar:* keep on top, move to another desktop, fullscreen,
+force close.
+
+*Controller:* hold a button to move or snap the focused window with the D-pad;
+another button opens the overview.
+
+*Looks:* animations and corner style match your theme, and animations can be
+turned off.
+
+*Limits.*
+- Games open fullscreen by default.
+- Some apps will not resize. They open at a fixed size, and the box says so.
+- A background window may be closed to save memory, and reloads when you return.
 
 **Desktop**
 - Wallpaper, shortcuts, folders and widgets.
