@@ -257,6 +257,8 @@ child account.
 *Size:* fonts, icon packs and sounds count against the 1 GB target, so extras are
 optional downloads or added by USB.
 
+![Customize screen mockup](media/customize.png)
+
 **Input**
 - Mouse and keyboard are the best experience.
 - Controller: the stick moves a pointer, with an on-screen keyboard.
