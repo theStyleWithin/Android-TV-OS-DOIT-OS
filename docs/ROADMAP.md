@@ -1519,6 +1519,8 @@ Styles wanted:
 look, so a new layout only changes what you see. Adding this later would mean
 rebuilding much of game mode.
 
+![Layouts screen mockup](media/layouts.png)
+
 ## Apps
 
 All preinstalled apps should be installed as ordinary apps on first boot, so they
