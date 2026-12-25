@@ -886,24 +886,34 @@ or we need to build our own.
 
 ![Notifications mockup](media/notifications.png)
 
-### File manager (planned)
+### Doit explorer (planned)
 
+Our own file manager, built by us. The aim is to get as close to KDE's Dolphin as
+an Android version can, rather than an Android-style file manager.
+
+**Layout**
+- Places sidebar: your folders, Trash, network and devices.
+- Icons, Compact and Details views, with zoom.
+- Tabs and split view.
+- Address bar with back, forward and up.
+- Info panel with actions for the selected file.
+- Terminal panel that follows the folder you are in.
+
+**What it does**
 - Browse the box, USB drives and network shares.
 - Copy, move, rename, delete, make folders, select several at once.
 - Zip and unzip.
 - Install an APK from a file, with a warning first.
 - Open with a chosen app.
-- Sort and search, show hidden files, two panes like a Linux file manager.
+- Sort and search, show hidden files.
 - Trash you can restore from, emptied when you choose.
 - Works with controller, mouse and keyboard.
+
+**Accounts**
 - Each account sees only its own files, plus a shared folder.
 - Child accounts: no APK installs, and no network shares unless allowed.
 
-Still to check: an open-source app to start from, such as
-[Material Files](https://github.com/zhanghai/MaterialFiles), and its size and
-licence.
-
-![File manager mockup](media/file-manager.png)
+![Doit explorer mockup](media/file-manager.png)
 
 ### Task monitor (planned)
 
