@@ -1690,7 +1690,7 @@ project writes itself. Each forked project goes in its own repository.
 For when DOIT OS is fully working and people are using it. Making your own version
 is not the only thing to do on the side. Have an idea for an app that does not
 exist yet? Take this repository and the
-[starter prompt](FORKING.md#starter-prompt-for-your-ai-agent) to an AI agent,
+[starter prompt](FORKING.md#tell-your-ai-agent) to an AI agent,
 tell it what you have in mind, bring your idea to life and just effing do it.
 
 ## Things to check

@@ -1,7 +1,7 @@
 # Make your own
 
-Take DOIT-OS and build something else with it. You don't need to ask. Change it,
-rename it, give it to an AI agent, and take it wherever works for you.
+Take DOIT-OS and make something new with it. You don't need to ask. Change it,
+rename it, hand it to an AI agent, go wild.
 
 **One rule:** if you share these files, or a big part of them, keep the copyright
 notice and the [licence](../LICENSE.md) (or a link to it) with them.
@@ -12,11 +12,15 @@ notice and the [licence](../LICENSE.md) (or a link to it) with them.
 the drivers, Termux and Moonlight. Some of them say that if you change them and
 share it, you have to share your changes too.
 
-## Starter prompt for your AI agent
+## Tell your AI agent
 
-Use it to make your own version of DOIT-OS, or to build an app idea of your own.
-For your own version, fork the repository and give your agent access to your
-fork. For an app, giving it this repository's address is enough. Then paste this:
+You can use this to make your own DOIT-OS, or to build an app you've dreamed up.
+
+- **Your own OS:** make your own copy of this project on GitHub (called a "fork")
+  and let your agent work on it.
+- **An app:** just give your agent this project's web address.
+
+Then copy this, fill in the [blanks], and paste it in:
 
 ```text
 Read README.md, AGENTS.md, docs/FORKING.md and docs/ROADMAP.md from
@@ -36,54 +40,50 @@ working until it has been built and run, and ask me before anything that unlocks
 flashes or erases.
 ```
 
-## Want it on another device?
+## Want it on a different box or device?
 
-DOIT-OS itself is made only for the NVIDIA SHIELD TV. If you like it and wish it
-ran on something else, you are encouraged to take these design plans
-([ROADMAP.md](ROADMAP.md)), fork this repository and clank away at your own
-version for any device you like, to your heart's content.
+DOIT-OS is made only for the NVIDIA SHIELD TV. Want it on something else? Go for
+it: take the plans ([the roadmap](ROADMAP.md)), fork the project and clank away to
+your heart's content.
 
-The one thing your device needs: **it can be unlocked and supports installing a
-custom OS.** You also need the means, the motivation and a way to build.
+**Your device must be able to be unlocked and take a custom OS.** You also need
+the time, the want-to and a computer that can build it.
 
-- **Easier:** LineageOS already supports your device. Start from its build.
-- **Much harder:** it does not. You or someone else has to get Android running on
-  it first.
-- **Before you start:** unlocking and flashing usually erase the device and can
-  break it, so back up and find out how to get back to the original system.
-- **What will not carry over:** parts made for the Shield, such as the NVIDIA
-  choices in [PACKAGES.md](PACKAGES.md). Check them for your device.
+- **Easier:** LineageOS (the system we build on) already supports your device.
+- **Much harder:** it doesn't. Someone has to get Android running on it first.
+- **Careful:** unlocking and installing usually wipes the device and can break it.
+  Save your stuff first, and find out how to go back.
+- **Shield parts:** some choices here are only for the Shield, like the NVIDIA
+  [ones](PACKAGES.md). Check them for your device.
 
-## Start
+## Doing it by hand
 
-1. Fork this repository.
+1. Fork this project.
 2. In `manifests/doitos.xml`, change the `fetch` address, project `name` and
    `revision` to yours.
 3. In `docs/BUILD.md`, change the `curl` address to yours.
-4. Follow [BUILD.md](BUILD.md).
+4. Follow [the build guide](BUILD.md).
 
-## Where to change things
+## What to change where
 
 | To change | Edit |
 |---|---|
-| Which apps are left out | `apps/debloat/Android.bp`, and record why in [PACKAGES.md](PACKAGES.md) |
-| Which apps are added | `PRODUCT_PACKAGES` in `product.mk` |
+| Apps to leave out | `apps/debloat/Android.bp`, and write down why in [PACKAGES.md](PACKAGES.md) |
+| Apps to add | `PRODUCT_PACKAGES` in `product.mk` |
 | Android settings | `overlay/` |
-| Which device | The LineageOS build target. Any device you can unlock and put a custom OS on; it is easiest if LineageOS already supports it |
+| Which device | The LineageOS build target |
 
 ## From the project author
 
-The project author would love to see what projects are made with DOIT OS. But in
-the spirit of DOIT OS, what you do with your project on your own time is your
-business. You don't need to ask the project author, tell them, show it off or
-brag about it. **Apart from keeping the licence notice when you share the project
-author's files, you owe the project author nothing.**
+The project author would love to see what you make with DOIT OS. But what you do
+on your own time is your business. You don't need to ask, tell, show off or brag.
+**Apart from keeping the licence notice when you share the project author's files,
+you owe the project author nothing.**
 
 You can say your project is based on DOIT OS. Just don't say the project author
-endorses it. That is nothing against your project: the project author simply
-doesn't endorse projects, and you still don't need their permission.
+endorses it. It's nothing against your project: the project author just doesn't
+endorse projects, and you still don't need permission.
 
-If the project author comes across your project, they will look on their own
-terms. The project author likes to be left alone and has obligations to no one,
-so please keep your distance and have fun with your new toys. This makes it easy
-for everyone.
+If the project author comes across your project, they'll look on their own terms.
+They like to be left alone and owe nobody anything, so keep your distance and
+have fun with your new toys. Easy for everyone.
