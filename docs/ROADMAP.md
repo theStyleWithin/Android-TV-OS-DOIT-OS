@@ -781,6 +781,8 @@ build.
 Still to check: what the SHIELD's recovery allows, including going back to an
 older version, and whether you can return to NVIDIA's original software.
 
+![Backup and recovery mockup](media/backup-recovery.png)
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
