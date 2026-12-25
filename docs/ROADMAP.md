@@ -261,6 +261,8 @@ Still to check: 4K, HDR and surround depend on NVIDIA's hardware support in
 LineageOS, so test them on the Shield before promising them. NVIDIA's AI
 upscaling is not planned.
 
+![Display and sound settings mockup](media/display-settings.png)
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
