@@ -1,0 +1,111 @@
+# Roadmap
+
+DOIT-OS is part of an "open-garden" software suite: software you control, can
+change and can leave. It aims to feel like an Android desktop gaming computer.
+
+This is a plan. Nothing here has been built or run on a device yet.
+
+## What it should be
+
+**Open and yours**
+- Offline-first, with local accounts only.
+- No Google apps or services, no NVIDIA apps or services such as GeForce NOW.
+- **Every app can be uninstalled, including the ones that come with the OS.** No
+  blocked uninstall buttons.
+- A base that others can fork and build on, with or without an AI agent, without
+  asking.
+
+**Desktop**
+- A KDE-style taskbar, familiar to Linux users.
+- Fast and smooth, with snappy, bubbly transitions.
+- Extremely customizable, as Linux is.
+
+**Game mode**
+- Should feel like playing on a Steam Deck.
+
+**Privacy, security and performance**
+- Hardened, but never at the cost of gaming performance.
+
+## Desktop design
+
+- Bottom panel: app menu on the left, pinned and running apps in the middle,
+  clock, network, volume and Bluetooth on the right.
+- App menu with search, favourites, categories and power options.
+- Windows that can be dragged, resized, snapped and minimised.
+- Wallpaper, shortcuts and widgets on the desktop.
+- Panel that can be moved, resized and reordered.
+- Themes, icon packs, swappable launchers and animation settings.
+- Layouts that can be exported and shared.
+
+## Game mode design
+
+- Full screen and controller-first.
+- Game library and recent games.
+- Quick menu for performance profile, brightness, Bluetooth and Wi-Fi.
+- One button to switch between game mode and the desktop.
+- Visual effects pared back while a game runs.
+
+Steam's own interface does not run natively on the Shield, so this is our own.
+
+## Apps
+
+All preinstalled apps should be installed as ordinary apps on first boot, so they
+uninstall cleanly. A factory reset brings them back. The core the box cannot run
+without, such as Settings and the system interface, is the exception. The
+launcher and keyboard become removable once another is installed.
+
+| App | Purpose | Status |
+|---|---|---|
+| F-Droid | App store | Wanted |
+| GitHub's Android app | Wanted by the author | See open questions |
+| "foss" | Wanted by the author | See open questions |
+| Obtainium | Installs apps from GitHub releases, no account | Proposed |
+| Moonlight | Streams games from your own PC | Proposed |
+
+## Building on other projects
+
+We borrow open-source code and rebuild our own versions where that is faster.
+
+| Part | Project | Licence | Plan |
+|---|---|---|---|
+| Taskbar and app menu | [Taskbar](https://github.com/farmerbb/Taskbar) | Apache 2.0 | Fork and restyle |
+| Game mode | [Pegasus](https://github.com/mmatyas/pegasus-frontend) | GPL v3 | Fork as the library |
+| PC streaming | [Moonlight](https://github.com/moonlight-stream/moonlight-android) | GPL v3 | Bundle |
+| GitHub apps | [Obtainium](https://github.com/ImranR98/Obtainium) | GPL v3 | Bundle |
+| App store | [F-Droid](https://github.com/f-droid/fdroidclient) | GPL v3 | Bundle |
+| Home screen ideas | [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Mixed, to check | Reference |
+
+Borrowed code keeps its own licence and notices. The REE licence covers what this
+project writes itself. Each forked project goes in its own repository.
+
+## Phases
+
+| Phase | Goal | Done when |
+|---|---|---|
+| 0. Groundwork (done) | Layout, licence, fork docs, first hardening | On `main` |
+| 1. First boot | Build the LineageOS tablet variant of `foster` and run it | It boots; controller, Wi-Fi, sound and video work |
+| 2. Clean-up and apps | Check apps and network traffic; removable apps; stores | Everything has a reason to be there and can be uninstalled |
+| 3. Desktop | Taskbar, app menu, windows, themes | It works with mouse, keyboard and controller |
+| 4. Game mode | Library, quick menu, switching | It can be used with a controller alone |
+| 5. Gaming performance | Measure against plain LineageOS and tune | At least as good |
+| 6. Sharing | Releases, own updater, install guide | A stranger can install and fork it |
+
+## Things to check
+
+- **Which Shield the author has.** Phase 1 assumes a `foster` model. No listed
+  tablet build was found for the 2019 tube (`sif`), which has only 2 GB of RAM.
+- **Tablet base.** The current docs and build commands use the TV builds. Update
+  them once the tablet build is confirmed. Some TV apps may behave differently.
+- **Windowed mode.** Android 15's is basic; test Taskbar on it early.
+- **Build machine.** Ideally Linux with a few hundred GB free.
+- **Frame rate.** Aim for a steady 60 fps.
+
+## Open questions
+
+- Which app is "foss"? Possibly the [Fossify](https://github.com/FossifyOrg)
+  set of basic apps.
+- GitHub's own app is proprietary and needs a GitHub account. Include it anyway,
+  use Obtainium instead, or offer both?
+- Separate user profiles with their own saves, or one shared setup with guests?
+- Gaming focus: native Android games, emulation, or PC streaming?
+- Theme, colours or mascot?
