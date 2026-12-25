@@ -167,6 +167,52 @@ blocking and the connection check get measured first, see
 
 ![Network and internet settings mockup](media/network-settings.png)
 
+### Controllers and Bluetooth settings (planned)
+
+Must have: a built-in button mapper like Steam's, friendly to any third-party
+controller, and brand detection.
+
+**Devices**
+- **Connected controllers:** name, brand, battery, player number.
+- **Pair a new device:** controller, keyboard, mouse or headset.
+- **Saved devices:** rename or forget.
+- **Bluetooth:** On or Off.
+
+**Brand detection**
+- Xbox, PlayStation, Nintendo, NVIDIA Shield, 8BitDo, Logitech, Razer and
+  RedMagic pads.
+- Shows the matching button icons on screen.
+- Many third-party pads say they are Xbox controllers, so recognise them in this
+  order: check the device and Bluetooth names and IDs; use shared community
+  layouts such as
+  [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB); ask
+  "Wrong brand?" once and remember the answer.
+
+**Third-party friendly**
+- **Unknown controller:** a short wizard ("press the bottom button") until every
+  button and stick is set.
+- The profile is saved, so the pad is recognised next time.
+- Share or import profiles as small files.
+
+**Button mapper**
+- Remap any button on a picture of your controller.
+- Per-game profiles that load on their own.
+- Dead zone, sensitivity and invert for sticks and triggers.
+- Extra layers: hold one button to give the others a second job.
+- Macros and turbo, off by default.
+- Controller as mouse and keyboard for the desktop.
+- A test screen showing each press live.
+- Reset to default.
+
+**Players**
+- Choose who is player 1.
+- Vibration On or Off, with a test.
+
+Still to check: what the Shield supports for pairing, battery and vibration, what
+a RedMagic controller reports over Bluetooth and cable (it may look exactly like
+an Xbox pad), and whether RedMagic is in the community list. Gyro aiming comes
+later, if the Shield can handle it.
+
 ### Game mode UI settings (planned)
 
 Found in Settings, UI interface settings, Game mode UI settings.
