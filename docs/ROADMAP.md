@@ -800,6 +800,49 @@ older version, and whether you can return to NVIDIA's original software.
 
 ![System versions mockup](media/system-versions.png)
 
+### On-screen keyboard (planned)
+
+**FUTO Keyboard** is the built-in, preinstalled keyboard. The controller typing,
+terminal keys and theming below are what we want from it; anything it lacks we
+would add.
+
+**When it shows**
+- Automatically when you select a text box.
+- Hidden when a real keyboard is plugged in.
+
+**Typing with a controller**
+- D-pad or stick moves the highlight.
+- Button shortcuts for delete, space, shift and enter.
+- Shoulder buttons move the cursor.
+- A faster Steam-style mode: each stick picks letters on its half.
+
+**Layouts**
+- QWERTY, AZERTY, QWERTZ, Dvorak and Colemak.
+- Numbers, symbols and emoji.
+- Terminal row: Ctrl, Alt, Tab, Esc and arrows.
+
+**Look and size**
+- Follows your theme.
+- Small, Medium or Large; docked or floating, out of the way of the text box.
+
+**Privacy**
+- No internet access.
+- Word suggestions stay on the box, per account, with a clear button.
+- Nothing is learned from password fields.
+
+**Also**
+- Clipboard history, off by default.
+- Swap in another keyboard app and remove ours.
+- Child accounts cannot add keyboards unless allowed.
+
+Still to check:
+- Size: third-party listings put it at about 134 to 164 MB, a real part of the
+  1 GB target. Extra languages and dictionaries stay optional.
+- Its licence: sources disagree, and some name FUTO Source First rather than an
+  open-source licence. Read the licence file to see what we may change and share.
+- That it asks for no internet permission.
+- How well it works with a controller on the SHIELD.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
@@ -1322,6 +1365,7 @@ launcher and keyboard become removable once another is installed.
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Preinstalled |
+| [FUTO Keyboard](https://github.com/futo-org/android-keyboard) | On-screen keyboard | Built in, preinstalled |
 
 **Zero emulators** come with the box, in the spirit of DO IT OS. You add your own
 in your own time.
