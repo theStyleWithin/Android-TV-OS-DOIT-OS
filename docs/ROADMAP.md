@@ -222,8 +222,40 @@ child account.
   what is running.
 
 **Customizing**
-- Themes, icon packs, fonts, swappable launchers and animation settings.
-- Layouts that can be exported and shared, or reset to default.
+
+*Themes.* Dark or light, accent colour, window and panel style (solid,
+see-through or glass), square or rounded corners.
+
+*Appearance.*
+- Icon packs and swappable launchers.
+- Fonts and text size.
+- Mouse pointer style and size.
+- Sounds for startup, notifications and clicks, each can be off.
+- Animations: bubbly, calm or off.
+
+*Layouts.*
+- Presets to start from: KDE-style (default), classic, dock and TV.
+- Add more panels and choose what is on each.
+
+*Sharing.*
+- Save your setup (theme, layout and widgets) as one file.
+- Export and import by USB.
+- Community themes through our customization system.
+- Anyone can take it to an AI agent and ask for a new one.
+
+*Safety net.*
+- Preview before applying, and undo.
+- Reset to default.
+- If a theme breaks the desktop, it starts in the default look.
+- Imported themes show what they can access before installing.
+
+*Accounts.* Each account has its own look. A parent can lock customizing for a
+child account.
+
+*Game mode* keeps its own look, with an option to match the desktop's colours.
+
+*Size:* fonts, icon packs and sounds count against the 1 GB target, so extras are
+optional downloads or added by USB.
 
 **Input**
 - Mouse and keyboard are the best experience.
