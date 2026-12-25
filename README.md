@@ -12,6 +12,14 @@
 design of the box's "OS", it says otherwise. DOIT OS is designed to reclaim
 ownership of the box you bought and paid for.**
 
+## Rules
+
+- **Everyone's welcome to report bugs, AI fans or not.** This is a pro-AI project,
+  and that isn't up for debate in Issues.
+- **Bring bugs, leave the baggage.**
+
+## About
+
 An offline-first, debloated, Android-based desktop OS for gaming and tinkering,
 made only for the NVIDIA SHIELD TV set-top box, with local accounts and a planned
 KDE-style taskbar and game mode. A pro-AI project.
