@@ -1275,6 +1275,15 @@ launcher and keyboard become removable once another is installed.
 | [Droid-ify](https://github.com/Droid-ify/client) | Another client for F-Droid apps, filling the "foss" slot | Preinstalled |
 | Obtainium | Installs apps from GitHub releases, no account | Preinstalled |
 | Moonlight | Streams games from your own PC | Preinstalled |
+| [Brave](https://github.com/brave/brave-browser), Android version | Web browser | Preinstalled |
+
+Brave notes:
+- Third-party mirrors list recent arm64 builds at about 210 to 260 MB, which is a
+  large part of the 1 GB size target. Check the official release.
+- Keep it updated through Obtainium or a store, since system updates are by USB
+  only.
+- Still to check: which of its extras (rewards, wallet, AI, VPN, usage
+  reporting) are on by default, and turn off what we can.
 
 **Zero emulators** come with the box, in the spirit of DO IT OS. You add your own
 in your own time.
