@@ -716,7 +716,8 @@ Videos of the mockup (made-up games):
 
 **Who's playing?**
 - A row of accounts with name and picture, moved through with a controller.
-- Hidden users are not shown; blurred ones stay blurred.
+- Hidden users are not on this row. They are in the hidden users list, where
+  blurred ones stay blurred.
 - With one account and no PIN, the box goes straight in.
 
 **Unlocking**
@@ -749,6 +750,8 @@ Videos of the mockup (made-up games):
 Still to check: TV builds normally have no lock screen like this, so it may depend
 on the tablet build or our own work. The controller pattern would be ours to
 build.
+
+![Lock screen mockup](media/lock-screen.png)
 
 ### Main settings screen (planned)
 
