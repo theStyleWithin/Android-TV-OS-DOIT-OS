@@ -1,5 +1,7 @@
 # DOIT-OS
 
+## **Android with a Linux attitude**
+
 An offline-first, local-account-only, debloated Android TV OS for set-top boxes
 such as the NVIDIA SHIELD TV. A pro-AI project.
 
