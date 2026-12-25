@@ -78,6 +78,7 @@ Deck's.
   the TV's backlight).
 - **Wi-Fi, Bluetooth and Offline mode.**
 - **Screenshot and screen recording.**
+- **Go to desktop.**
 - **Sleep, restart, shut down.**
 
 **Performance**
@@ -181,6 +182,8 @@ blank picture.
 
 Still to check: recording must not cost gaming performance, so measure it on the
 Shield, especially 4K, 60 frames and instant replay. Some apps block recording.
+
+![Screen recording mockup](media/screen-recording.png)
 
 #### Instant replay (planned)
 
@@ -326,6 +329,79 @@ Still to check: SHIELD models have only 2 or 3 GB of memory, so big games are
 likely to be closed in the background. Test how many stay running.
 
 ![Switch game row mockup](media/switch-game.png)
+
+#### Game library (planned)
+
+Everything you can play, in one place. No games come with the box.
+
+**Browsing**
+- A grid of games, with the chosen one's details beside it.
+- **Filters:** All, Recent, Favourites, Android, each emulated system, your
+  collections, Hidden.
+- **Sort:** name, last played, play time or newest.
+- **Search** with an on-screen keyboard.
+
+**Adding games**
+- Installed Android games appear by themselves.
+- Emulated games come from a USB drive or a folder on the box.
+
+**For each game**
+- Play, favourite, add to a collection, hide.
+- **Change artwork:** your own picture or a screenshot. Downloading box art is
+  off by default.
+- **Remove:** asks first, and keeps your saves unless you say otherwise.
+
+Each account has its own library, favourites and collections. Child accounts see
+only the games they are allowed to play.
+
+![Game library mockup](media/game-library.png)
+
+#### Switching between game mode and desktop (planned)
+
+**Going to the desktop**
+- **Go to desktop** in quick access, or a button combo you choose.
+
+**Coming back**
+- A **Game mode** button on the taskbar, or the same combo.
+
+**Your game**
+- It is paused and muted, and shows on the taskbar.
+- Resume it or close it from the desktop.
+- Emulated games auto-save a state first, in case the box has to close them.
+- Recording and instant replay stop.
+
+**Settings**
+- **Start in:** game mode (default), desktop, or whichever you used last.
+- **Child accounts:** a parent chooses whether the desktop is allowed.
+
+The desktop in this mockup is a placeholder; desktop mode is not designed yet.
+
+![Desktop switching mockup](media/desktop-switch.png)
+
+#### Performance settings (planned)
+
+**Profile**
+- **Balanced** (default): full speed when a game needs it, slower and quieter
+  when it does not.
+- **Max:** holds speed high for heavy games. Warmer, and the fan is louder.
+- **Quiet:** caps speed to keep the fan slow, for light and older games.
+
+**Frame rate limit**
+- 60 (default), 30 or Off. A limit of 30 can steady a heavy game and run cooler.
+
+**Performance overlay**
+- Off (default), frame rate, or everything: frame rate, processor, graphics,
+  memory and temperature.
+
+**Per game**
+- **Save for this game** remembers the profile and limit for it.
+
+Child accounts do not see these.
+
+Still to check: which of these LineageOS can control on the Shield (processor
+and graphics speed, fan, frame limit). Test each before offering it.
+
+![Performance settings mockup](media/performance.png)
 
 ### Console-style layouts
 
