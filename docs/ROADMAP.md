@@ -805,6 +805,8 @@ older version, and whether you can return to NVIDIA's original software.
 A built-in keyboard is preinstalled; which one is not chosen yet. The controller
 typing, terminal keys and theming below are what we want from it.
 
+**Autocorrect is off by default.** You can turn it on in the keyboard settings.
+
 **When it shows**
 - Automatically when you select a text box.
 - Hidden when a real keyboard is plugged in.
