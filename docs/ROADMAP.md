@@ -200,6 +200,8 @@ Saving an edit re-makes the video, so it waits until no game is running.
 Possible base: [Media3 Transformer](https://developer.android.com/media/media3/transformer),
 Android's free video editing library. Still to check: speed on the Shield.
 
+![Video editor mockup](media/video-editor.png)
+
 ### Console-style layouts
 
 Pick your favourite console's interface and game mode takes on that look. The
