@@ -2,6 +2,8 @@
 
 ## **Android with a Linux attitude**
 
+**An OS that just lets you effing DOIT!**
+
 **A lightweight Android operating system for use with the NVIDIA SHIELD TV.**
 
 ## Mission statement
