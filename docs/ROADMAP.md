@@ -71,6 +71,16 @@ on that look.
   dashboard, with our own art and sounds.
 - People can make and share more.
 
+Styles wanted:
+
+| Maker | Consoles |
+|---|---|
+| Nintendo | GameCube, Wii, DS, 3DS, Wii U, Switch and Switch 2 |
+| PlayStation | PSP, PS Vita, PS3, PS4, PS5 |
+| Sega | Dreamcast |
+| Xbox | Xbox 360, Xbox One, Xbox Series X |
+| Just for fun | Ouya, Stadia |
+
 **Build this early.** Keep games, settings and the quick menu separate from the
 look, so a new layout only changes what you see. Adding this later would mean
 rebuilding much of game mode.
