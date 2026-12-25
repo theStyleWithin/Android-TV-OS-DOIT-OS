@@ -1015,10 +1015,15 @@ Sections down the left, the chosen section's options on the right:
 - **Network and internet:** Wi-Fi, Ethernet, network time.
 - **Controllers and Bluetooth:** pairing and button mapping.
 - **Display and sound:** resolution, HDMI-CEC, audio output.
+- **Notifications:** pop-ups, bell sound, privacy, per-app control.
 - **Accounts:** local users, up to 8, no sign-in or email, optional PIN.
 - **Apps:** installed apps, F-Droid and Obtainium, default apps.
-- **Storage:** internal storage and USB drives.
+- **Storage:** internal storage and USB drives, Doit explorer and task monitor.
 - **Privacy and security:** app permissions, unknown apps, private DNS.
+- **Backup and recovery:** back up, restore, system versions, safe mode and
+  recovery.
+- **Accessibility:** seeing, hearing, controls, calm and focus.
+- **Language, date and time:** language, keyboard, clock, stardate and units.
 - **Developer mode:** menu on, computer debugging off, rooted debugging off.
 - **About:** version, licences, restart or shut down.
 
