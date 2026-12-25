@@ -32,7 +32,7 @@ This is a plan. Nothing here has been built or run on a device yet.
 
 ## Size target
 
-**Goal:** the whole vision here, working and playable, in no more than **1 GB**.
+**Goal:** the whole vision here, working and playable, in no more than **1 GB** installed.
 
 - The SHIELD has limited storage, so every part has to earn its space.
 - Count the OS and the apps that come with it. Games, saves and recordings are not
