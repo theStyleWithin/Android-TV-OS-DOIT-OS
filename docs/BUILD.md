@@ -19,13 +19,14 @@ Then build one target:
 
 ```bash
 source build/envsetup.sh
-breakfast foster user
-brunch foster user
+breakfast foster userdebug
+brunch foster userdebug
 ```
 
-Keep `user` on both lines, or the build falls back to `userdebug`, which is
-meant for development. Use `sif` in place of `foster` for the 2019 tube. Do not
-set `WITH_GMS`, `WITH_SU` or `WITH_ADB_INSECURE`.
+`userdebug` is the tinkerer's build: it allows rooted debugging once the user
+turns it on, at some cost to security compared with `user`. Use `sif` in place of
+`foster` for the 2019 tube. Do not set `WITH_GMS`, `WITH_SU` or
+`WITH_ADB_INSECURE`.
 
 ## Sign with your own keys
 

@@ -36,8 +36,7 @@ A tinkerer's OS: developer mode is on by default, and the user can turn it off.
 | Debugging from a computer (USB or network) | Off until the user turns it on |
 | Rooted debugging | Off until the user turns it on |
 
-To check: rooted debugging needs a `userdebug` build, while the current build
-docs use `user`. Full root for apps would need a tool such as Magisk, added by
+Rooted debugging needs a `userdebug` build, which the build docs use. Full root for apps would need a tool such as Magisk, added by
 the user.
 
 ## Desktop design

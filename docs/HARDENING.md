@@ -15,7 +15,7 @@ GrapheneOS and does not offer its level of protection.
 
 | Step | Where |
 |---|---|
-| Build the `user` variant | [BUILD.md](BUILD.md) |
+| Build the `userdebug` variant, keeping rooted debugging off until wanted | [BUILD.md](BUILD.md) |
 | Sign with private keys | [BUILD.md](BUILD.md) |
 | Install updates promptly; the automatic updater is removed | [PACKAGES.md](PACKAGES.md) |
 
