@@ -886,6 +886,40 @@ or we need to build our own.
 
 ![Notifications mockup](media/notifications.png)
 
+### File manager (planned)
+
+- Browse the box, USB drives and network shares.
+- Copy, move, rename, delete, make folders, select several at once.
+- Zip and unzip.
+- Install an APK from a file, with a warning first.
+- Open with a chosen app.
+- Sort and search, show hidden files, two panes like a Linux file manager.
+- Trash you can restore from, emptied when you choose.
+- Works with controller, mouse and keyboard.
+- Each account sees only its own files, plus a shared folder.
+- Child accounts: no APK installs, and no network shares unless allowed.
+
+Still to check: an open-source app to start from, such as
+[Material Files](https://github.com/zhanghai/MaterialFiles), and its size and
+licence.
+
+### Task monitor (planned)
+
+- What is running, with memory and processor use for each.
+- Close or force stop an app.
+- Total memory, processor, storage and temperature.
+- A small overlay during games: frame rate, processor and temperature (off by
+  default).
+- See which apps start at boot, and turn them off.
+- Developer view: the process list, only with developer mode on.
+- Child accounts: view only.
+
+It is likely ours to build as part of the system, since Android limits what an
+ordinary app can see.
+
+Still to check: which readings the SHIELD reports, such as temperature and frame
+rate.
+
 ### Main settings screen (planned)
 
 Sections down the left, the chosen section's options on the right:
