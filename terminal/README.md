@@ -9,6 +9,8 @@ Linux computer with a pretend Termux folder. It has never run on Android, in Ter
 or on a SHIELD, and the OS build does not include it.** There is nothing to install
 on a box yet. [What has to happen first](docs/FORK.md).
 
+**[Guide with pictures](GUIDE.md):** how to use it, in plain words.
+
 ## What it does
 
 - **`doit`** runs plain words: `doit wifi settings`, `doit about this box`. The real

@@ -3,9 +3,11 @@
 The file manager for DOIT OS, a first version modelled on KDE's Dolphin. See
 [the roadmap](../docs/ROADMAP.md#doit-explorer-planned).
 
-**Status: it compiles and its file logic passes tests on a computer. It has not
-been run on Android, on an emulator or on a SHIELD.** DOIT OS does not build it
-yet: this folder has no `Android.bp`.
+**Status: it compiles, its file logic passes tests on a computer, and much of it
+has been tried on the Android 15 emulator. It has not been run on a SHIELD or on
+DOIT OS.** DOIT OS does not build it yet: this folder has no `Android.bp`.
+
+[**Guide with screenshots**](GUIDE.md), including what was and was not tried.
 
 Java and the Android framework only, with no libraries in the app.
 

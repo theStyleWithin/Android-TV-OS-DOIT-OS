@@ -30,4 +30,11 @@ public class PaneTest {
         assertTrue(pane.targets().isEmpty());
         assertNull(pane.focused);
     }
+
+    @Test
+    public void aNewPaneWantsTheControllerFocusAndCountsInWords() {
+        assertTrue(new Pane(new File("/a")).refocus);
+        assertEquals("1 item", Pane.count(1));
+        assertEquals("0 items", Pane.count(0));
+    }
 }

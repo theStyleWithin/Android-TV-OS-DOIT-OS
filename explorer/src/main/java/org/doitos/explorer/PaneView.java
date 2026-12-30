@@ -2,6 +2,7 @@
 package org.doitos.explorer;
 
 import android.content.Context;
+import android.graphics.drawable.StateListDrawable;
 import android.text.format.DateFormat;
 import android.text.format.Formatter;
 import android.view.Gravity;
@@ -117,7 +118,10 @@ final class PaneView extends LinearLayout {
             list = g;
         }
         header.setVisibility(mode == Mode.DETAILS ? VISIBLE : GONE);
-        list.setSelector(Ui.box(c, 0, Ui.MINT));
+        // Only while the files have the focus: otherwise two things look focused at once.
+        StateListDrawable selector = new StateListDrawable();
+        selector.addState(new int[] {android.R.attr.state_focused}, Ui.box(c, 0, Ui.MINT));
+        list.setSelector(selector);
         list.setDrawSelectorOnTop(true);
         list.setAdapter(adapter);
         list.setOnItemClickListener((p, v, position, id) -> {
@@ -142,12 +146,49 @@ final class PaneView extends LinearLayout {
             public void onNothingSelected(AdapterView<?> p) {}
         });
         list.setOnFocusChangeListener((v, focused) -> {
-            if (focused) host.activate(this);
+            if (!focused) return;
+            host.activate(this);
+            // The row that shows the ring must be the one actions apply to.
+            list.post(this::syncFocused);
         });
         body.addView(list);
         body.addView(empty);
-        if (hadFocus) list.requestFocus();
+        if (hadFocus) focusOnceLaidOut(list);
         refresh();
+        showFocused();
+    }
+
+    /** Puts the controller's place back on the row last used, such as a file just renamed. */
+    void showFocused() {
+        int at = indexOfFocused();
+        if (at >= 0) list.setSelection(at);
+    }
+
+    private int indexOfFocused() {
+        if (pane == null || pane.focused == null) return -1;
+        for (int i = 0; i < pane.items.size(); i++) {
+            if (pane.items.get(i).file.equals(pane.focused)) return i;
+        }
+        return -1;
+    }
+
+    private void syncFocused() {
+        int at = list.getSelectedItemPosition();
+        if (pane == null || !list.hasFocus() || at < 0 || at >= pane.items.size()) return;
+        pane.focused = pane.items.get(at).file;
+        host.focusMoved(this);
+    }
+
+    /** A new list has no size yet, and focus given to it then is lost again. */
+    private static void focusOnceLaidOut(View view) {
+        view.addOnLayoutChangeListener(new OnLayoutChangeListener() {
+            @Override
+            public void onLayoutChange(View v, int left, int top, int right, int bottom,
+                    int oldLeft, int oldTop, int oldRight, int oldBottom) {
+                v.removeOnLayoutChangeListener(this);
+                v.post(v::requestFocus);
+            }
+        });
     }
 
     void bind(Pane p) {

@@ -633,7 +633,7 @@
    "needs": [],
    "tier": "planned",
    "status": "planned",
-   "why": "Doit explorer doesn't exist yet",
+   "why": "the terminal can't open Doit explorer yet",
    "also": [
     "file explorer"
    ]

@@ -53,6 +53,40 @@ what DOIT-OS changes.
 - Hardened for privacy and security, but not at the cost of gaming performance. See [hardening](docs/HARDENING.md).
 - Gaming performance measured against plain LineageOS.
 
+## Apps
+
+Two apps of our own, both first versions. Neither has run on a SHIELD or on DOIT
+OS, and neither is part of the OS build yet.
+
+### Doit explorer
+
+The file manager, aiming to be as close to KDE's Dolphin as Android allows: tabs,
+split view, a Trash you can restore from, zip, and a search for your files only.
+No web search bar and no permission to use the network.
+
+![Doit explorer in split view, on the Android emulator](explorer/docs/screenshots/split.png)
+
+*From the Android 15 emulator on a computer, with made-up files. Not a SHIELD.*
+
+**Spirit:** more options, offline, and yours.
+
+[How it works](explorer/GUIDE.md) · [Build and controls](explorer/README.md)
+
+### DOIT terminal
+
+Type plain words such as `doit wifi settings`. It shows you the real command,
+helps with typos, asks before common commands that change things, and lets you
+make your own commands. It can't be installed on a box yet.
+
+![The DOIT terminal's numbered menu](terminal/docs/screenshots/menu.png)
+
+*Real output from the code, run on a computer with stand-in Android programs. Not
+a SHIELD.*
+
+**Spirit:** nobody has to feel stupid using a terminal.
+
+[How it works](terminal/GUIDE.md) · [Details](terminal/README.md)
+
 ## Layout
 
 | Path | Contents |
@@ -62,7 +96,7 @@ what DOIT-OS changes.
 | `overlay/` | Android settings overrides |
 | `bootanimation/` | Boot animation and the script that makes it |
 | `tools/` | [Build script](docs/BUILD_SCRIPT.md), not yet run through a real build |
-| `explorer/` | [Doit explorer](explorer/README.md), the file manager; not yet run on Android |
+| `explorer/` | [Doit explorer](explorer/README.md), the file manager; tried on an Android emulator only |
 | `terminal/` | The planned terminal's [command layer](terminal/README.md), not yet run on Android; Apache 2.0 |
 | `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
 | `docs/` | [roadmap](docs/ROADMAP.md), [build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |

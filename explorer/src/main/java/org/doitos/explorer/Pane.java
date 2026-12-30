@@ -47,11 +47,18 @@ final class Pane {
     volatile int generation;
     /** True from the start of a load until its rows arrive. Nothing can be acted on then. */
     boolean loading;
-    /** The files had the controller focus when a load began and should get it back. */
-    boolean refocus;
+    /**
+     * Give the files the controller focus once rows arrive: at first, and again if they had it
+     * when a load began. An empty list cannot take focus, so it has to wait for the rows.
+     */
+    boolean refocus = true;
 
     Pane(File start) {
         history = new History<>(Loc.folder(start));
+    }
+
+    static String count(int items) {
+        return items == 1 ? "1 item" : items + " items";
     }
 
     Loc loc() {

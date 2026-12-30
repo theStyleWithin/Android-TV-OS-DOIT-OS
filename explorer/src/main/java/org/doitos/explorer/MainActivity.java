@@ -493,8 +493,8 @@ public final class MainActivity extends Activity implements PaneView.Host {
                 p.finishLoad(items, trash, text);
                 if (view.pane == p) {
                     view.refresh();
-                    if (p.refocus && view == view()) view.list.requestFocus();
-                    p.refocus = false;
+                    view.showFocused();
+                    if (p.refocus && view == view()) focusFiles(view);
                 }
                 showSelection();
                 if (loc.query() != null && items.size() >= SEARCH_LIMIT) {
@@ -502,6 +502,28 @@ public final class MainActivity extends Activity implements PaneView.Host {
                 }
             });
         });
+    }
+
+    /**
+     * Posted, so that it runs after the new rows are laid out: focus given to a list with no size
+     * yet is lost again. At start the window may not be ready either, so the wish stays until it
+     * is, and {@link #onWindowFocusChanged} tries again.
+     */
+    private void focusFiles(PaneView view) {
+        view.list.post(() -> {
+            Pane p = view.pane;
+            if (p == null || p.loading || !p.refocus || view != view() || !hasWindowFocus()) {
+                return;
+            }
+            p.refocus = false;
+            view.list.requestFocus();
+        });
+    }
+
+    @Override
+    public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        if (hasFocus && !tabs.isEmpty()) focusFiles(view());
     }
 
     private void reload() {
@@ -549,6 +571,8 @@ public final class MainActivity extends Activity implements PaneView.Host {
     private void moved() {
         pane().clearSelection();
         pane().focused = null;
+        // Wherever this was asked from (a button, the path box, search), go on to the files.
+        pane().refocus = true;
         search.setVisibility(View.GONE);
         load(view());
         view().list.setSelection(0);
@@ -610,7 +634,6 @@ public final class MainActivity extends Activity implements PaneView.Host {
         if (text.trim().isEmpty()) return;
         search.setText("");
         navigate(new Pane.Loc(currentDir(), text.trim(), false));
-        view().list.requestFocus();
     }
 
     private void selectTab(int index) {
@@ -878,8 +901,9 @@ public final class MainActivity extends Activity implements PaneView.Host {
         File f = targets.get(0);
         ask("Rename", f.getName(), name -> {
             try {
-                ops.rename(f, name);
+                File renamed = ops.rename(f, name);
                 clearSelection();
+                pane().focused = renamed;
                 reload();
             } catch (IOException e) {
                 message("Not renamed", FileOps.describe(e));
@@ -892,7 +916,7 @@ public final class MainActivity extends Activity implements PaneView.Host {
         File dir = currentDir();
         ask("New folder", "", name -> {
             try {
-                ops.newFolder(dir, name);
+                pane().focused = ops.newFolder(dir, name);
                 reload();
             } catch (IOException e) {
                 message("Folder not made", FileOps.describe(e));
@@ -1077,7 +1101,7 @@ public final class MainActivity extends Activity implements PaneView.Host {
         if (one != null && one.isDirectory()) {
             a.add(new Action("Open", () -> open(one)));
             a.add(new Action("Open in new tab", () -> newTab(one)));
-        } else if (one != null) {
+        } else if (one != null && !InstallGate.hasPackageName(one.getName())) {
             a.add(new Action("Open with…", () -> send(one, true)));
         }
         a.add(new Action("Copy", () -> cut(false)));
@@ -1140,7 +1164,7 @@ public final class MainActivity extends Activity implements PaneView.Host {
     /** The status bar and the info panel. */
     private void showSelection() {
         Pane p = pane();
-        String text = p.loading ? "Loading…" : p.items.size() + " items";
+        String text = p.loading ? "Loading…" : Pane.count(p.items.size());
         if (p.selected.size() == 1) {
             text += " · " + p.selected.iterator().next().getName() + " selected";
         } else if (p.selected.size() > 1) {
@@ -1165,7 +1189,8 @@ public final class MainActivity extends Activity implements PaneView.Host {
             icon.setImageDrawable(one == null ? new FileIcon("", true)
                     : new FileIcon(one.getName(), one.isDirectory()));
             info.addView(icon, new LinearLayout.LayoutParams(-1, dp(90)));
-            TextView name = Ui.text(this, describe(targets), 14, Ui.TEXT);
+            TextView name = Ui.text(this, one == null ? describe(targets) : one.getName(), 14,
+                    Ui.TEXT);
             name.setGravity(Gravity.CENTER_HORIZONTAL);
             info.addView(name, new LinearLayout.LayoutParams(-1, -2));
         }
@@ -1201,9 +1226,18 @@ public final class MainActivity extends Activity implements PaneView.Host {
         e.setText(start);
         int dot = start.lastIndexOf('.');
         e.setSelection(0, dot > 0 ? dot : start.length());
-        new AlertDialog.Builder(this).setTitle(title).setView(e)
+        e.setImeOptions(EditorInfo.IME_ACTION_DONE | EditorInfo.IME_FLAG_NO_EXTRACT_UI);
+        AlertDialog dialog = new AlertDialog.Builder(this).setTitle(title).setView(e)
                 .setPositiveButton("OK", (d, w) -> done.accept(e.getText().toString()))
                 .setNegativeButton("Cancel", null).show();
+        // Enter, or the on-screen keyboard's tick, means OK. It must not just move to Cancel.
+        e.setOnEditorActionListener((v, action, event) -> {
+            if ((event == null || event.getAction() == KeyEvent.ACTION_DOWN)
+                    && dialog.isShowing()) {
+                dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
+            }
+            return true;
+        });
         e.requestFocus();
     }
 
