@@ -1666,6 +1666,22 @@ We borrow open-source code and rebuild our own versions where that is faster.
 Borrowed code keeps its own licence and notices. The REE licence covers what this
 project writes itself. Each forked project goes in its own repository.
 
+## Leaving DOIT OS (planned)
+
+No gatekeeping on the way out. If you want to leave DOIT OS, installing another
+OS should be really easy.
+
+- A clear **Leave DOIT OS** choice, and a terminal command for it, that restarts
+  into recovery. It asks first and says that installing another OS can erase data.
+- Install the new OS from a USB stick, or from a PC.
+- DOIT OS never locks the bootloader again, so the unlock step does not have to be
+  done a second time.
+
+The first unlock still happens before DOIT OS is on the box, so DOIT OS cannot
+change it. Still to check: recovery and the USB stick on a real SHIELD, which
+controllers and keyboards work there, and who may use this on a box with child
+accounts.
+
 ## Coming soon
 
 - **"Potential" Google Play services framework support** (low priority). To be
