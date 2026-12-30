@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DO IT Dark, colours from docs/media/doit-dark.png. -->
+<resources>
+    <color name="settings_background">#FF0B0E16</color> <!-- ink -->
+    <color name="lb_preference_decor_list_background">#FF161C33</color> <!-- navy -->
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- No notifications on the lock screen unless the user turns them on. -->
+    <integer name="def_lock_screen_show_notifications">0</integer>
+</resources>

@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Several local users on one box. -->
-    <bool name="config_enableMultiUser">true</bool>
+    <bool name="config_enableMultiUserUI">true</bool>
     <integer name="config_multiuserMaximumUsers">8</integer>
+
+    <!-- A guest is temporary: wiped when they leave. -->
+    <bool name="config_guestUserEphemeral">true</bool>
 
     <!-- Time sync without Google's server. -->
     <string-array translatable="false" name="config_ntpServers">
         <item>ntp://time.cloudflare.com</item>
     </string-array>
+
+    <!-- DO IT Dark: mint accent in the system's dark dialogs and controls. -->
+    <color name="accent_device_default_dark">#ff7ee0c3</color>
 </resources>

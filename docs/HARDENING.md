@@ -10,6 +10,7 @@ GrapheneOS and does not offer its level of protection.
 | Build refuses root (`WITH_SU`), unauthenticated ADB and `eng` builds | `product.mk` |
 | Build refuses Google apps | `product.mk` |
 | Time sync uses `time.cloudflare.com` instead of Google | `overlay/` |
+| Notifications are hidden on the lock screen by default | `overlay/` |
 
 ## Done by whoever builds
 

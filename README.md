@@ -60,6 +60,8 @@ what DOIT-OS changes.
 | `product.mk` | Build changes, picked up by LineageOS as `vendor/extra/product.mk` |
 | `apps/debloat/` | Stub app that removes unwanted apps from the build |
 | `overlay/` | Android settings overrides |
+| `bootanimation/` | Boot animation and the script that makes it |
+| `tools/` | [Build script](docs/BUILD_SCRIPT.md), not yet run through a real build |
 | `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
 | `docs/` | [roadmap](docs/ROADMAP.md), [build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
 

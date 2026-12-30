@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DO IT Dark, colours from docs/media/doit-dark.png. -->
+<resources>
+    <color name="tp_fragment_container_background_color">#FF0B0E16</color> <!-- ink -->
+    <color name="tp_preference_panel_background_color">#FF161C33</color> <!-- navy -->
+    <color name="tp_preference_item_icon_default_background_color">#FF222A46</color> <!-- panel -->
+    <color name="tp_preference_item_primary_text_default_color">#FFF4F6FB</color> <!-- text -->
+    <color name="tp_preference_switch_thumb_on_default_color">#FF7EE0C3</color> <!-- mint -->
+    <color name="tp_preference_switch_track_on_default_color">#807EE0C3</color> <!-- mint, half -->
+</resources>
