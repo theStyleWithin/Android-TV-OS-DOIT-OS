@@ -1676,11 +1676,16 @@ OS should be really easy.
 - Install the new OS from a USB stick, or from a PC.
 - DOIT OS never locks the bootloader again, so the unlock step does not have to be
   done a second time.
+- **Child accounts cannot replace the OS.** The Leave DOIT OS choice and the
+  terminal command refuse a child account.
+
+This blocks DOIT OS's own ways out. It may not stop someone who uses the startup
+button combo to reach recovery.
 
 The first unlock still happens before DOIT OS is on the box, so DOIT OS cannot
 change it. Still to check: recovery and the USB stick on a real SHIELD, which
-controllers and keyboards work there, and who may use this on a box with child
-accounts.
+controllers and keyboards work there, how the box knows an account is a child's,
+and whether the startup button combo can be blocked.
 
 ## Coming soon
 
