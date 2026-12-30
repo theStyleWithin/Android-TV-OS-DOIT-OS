@@ -1,0 +1,5 @@
+{
+ "app_id": "org.doitos.terminal",
+ "package_repo": "",
+ "adb_device": "localhost:5555"
+}

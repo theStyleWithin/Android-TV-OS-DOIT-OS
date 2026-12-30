@@ -62,6 +62,7 @@ what DOIT-OS changes.
 | `overlay/` | Android settings overrides |
 | `bootanimation/` | Boot animation and the script that makes it |
 | `tools/` | [Build script](docs/BUILD_SCRIPT.md), not yet run through a real build |
+| `terminal/` | The planned terminal's [command layer](terminal/README.md), not yet run on Android; Apache 2.0 |
 | `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
 | `docs/` | [roadmap](docs/ROADMAP.md), [build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
 
@@ -79,4 +80,6 @@ and [make your own version](docs/FORKING.md#want-it-on-a-different-box-or-device
 
 This project's own files are under the [REE Open Source License 2.0](LICENSE.md)
 ([source](https://github.com/theStyleWithin/REE-Open-Source-License-REE-1.0-)).
+The exception is `terminal/`, rewritten from Alias Maker, which is under Apache
+2.0 (see [its licence](terminal/LICENSE) and [notice](terminal/NOTICE)).
 LineageOS, Android, the kernel and vendor drivers keep their own licences.

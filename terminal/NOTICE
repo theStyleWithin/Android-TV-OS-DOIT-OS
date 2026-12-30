@@ -1,0 +1,15 @@
+DOIT terminal (command layer for DOIT-OS)
+
+Rewritten for DOIT-OS (Android) from Alias Maker by theStyleWithin
+https://github.com/theStyleWithin/Alias-maker
+Licensed under the Apache License, Version 2.0 (see LICENSE in this folder).
+
+Taken or adapted from Alias Maker: custom commands, showing the real command
+first, the typo helper (including its typing-mistake distance), answering other
+systems' package commands, the command log, the searchable command database,
+and the bash prompt and not-found hooks.
+Changed: rewritten for a Termux-based terminal on an Android set-top box, with
+new seat belts for typed commands, a numbered menu and TV commands.
+
+The files in this terminal/ folder are under the Apache License 2.0, not the
+licence of the rest of the repository.
