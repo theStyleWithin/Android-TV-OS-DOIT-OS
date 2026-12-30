@@ -20,3 +20,6 @@ PRODUCT_PACKAGE_OVERLAYS += vendor/extra/overlay
 
 PRODUCT_PACKAGES += \
     DoitDebloat
+
+# Boot animation. Regenerate with bootanimation/make_bootanimation.py.
+TARGET_BOOTANIMATION := vendor/extra/bootanimation/bootanimation.zip

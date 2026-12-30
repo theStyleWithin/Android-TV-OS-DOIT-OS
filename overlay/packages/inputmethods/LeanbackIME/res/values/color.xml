@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DO IT Dark, colours from docs/media/doit-dark.png. -->
+<resources>
+    <color name="keyboard_background">#FF161C33</color> <!-- navy -->
+    <color name="candidate_background">#FF0B0E16</color> <!-- ink -->
+    <color name="key_text_default">#FFF4F6FB</color> <!-- text -->
+    <color name="candidate_font_color">#FF7EE0C3</color> <!-- mint -->
+    <color name="enter_key_font_color">#FF7EE0C3</color> <!-- mint -->
+</resources>

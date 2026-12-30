@@ -1,0 +1,690 @@
+{
+ "version": 1,
+ "commands": [
+  {
+   "id": "settings",
+   "category": "screens",
+   "phrase": "open settings",
+   "command": "am start -a android.settings.SETTINGS",
+   "explanation": "Opens Settings.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": [
+    "settings"
+   ]
+  },
+  {
+   "id": "wifi",
+   "category": "screens",
+   "phrase": "wifi settings",
+   "command": "am start -a android.settings.WIFI_SETTINGS",
+   "explanation": "Opens the network and Wi-Fi screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": [
+    "internet settings",
+    "network settings"
+   ]
+  },
+  {
+   "id": "sound",
+   "category": "screens",
+   "phrase": "sound settings",
+   "command": "am start -a android.settings.SOUND_SETTINGS",
+   "explanation": "Opens the sound screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": []
+  },
+  {
+   "id": "apps",
+   "category": "screens",
+   "phrase": "app settings",
+   "command": "am start -a android.settings.APPLICATION_SETTINGS",
+   "explanation": "Opens the list of apps, to open, stop or uninstall one.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": [
+    "manage apps",
+    "uninstall an app"
+   ]
+  },
+  {
+   "id": "storagescreen",
+   "category": "screens",
+   "phrase": "storage settings",
+   "command": "am start -a android.settings.INTERNAL_STORAGE_SETTINGS",
+   "explanation": "Opens the storage screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": []
+  },
+  {
+   "id": "date",
+   "category": "screens",
+   "phrase": "date settings",
+   "command": "am start -a android.settings.DATE_SETTINGS",
+   "explanation": "Opens the date and time screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": [
+    "time settings"
+   ]
+  },
+  {
+   "id": "lang",
+   "category": "screens",
+   "phrase": "language settings",
+   "command": "am start -a android.settings.LOCALE_SETTINGS",
+   "explanation": "Opens the language screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": []
+  },
+  {
+   "id": "kbd",
+   "category": "screens",
+   "phrase": "keyboard settings",
+   "command": "am start -a android.settings.INPUT_METHOD_SETTINGS",
+   "explanation": "Opens the keyboard screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": []
+  },
+  {
+   "id": "access",
+   "category": "screens",
+   "phrase": "accessibility settings",
+   "command": "am start -a android.settings.ACCESSIBILITY_SETTINGS",
+   "explanation": "Opens the accessibility screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": []
+  },
+  {
+   "id": "captions",
+   "category": "screens",
+   "phrase": "caption settings",
+   "command": "am start -a android.settings.CAPTIONING_SETTINGS",
+   "explanation": "Opens the subtitle and caption screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": [
+    "subtitle settings"
+   ]
+  },
+  {
+   "id": "dev",
+   "category": "screens",
+   "phrase": "developer settings",
+   "command": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS",
+   "explanation": "Opens Developer options.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": [
+    "developer options"
+   ]
+  },
+  {
+   "id": "about",
+   "category": "screens",
+   "phrase": "about settings",
+   "command": "am start -a android.settings.DEVICE_INFO_SETTINGS",
+   "explanation": "Opens the About screen.",
+   "needs": [
+    "am"
+   ],
+   "tier": "am",
+   "also": []
+  },
+  {
+   "id": "model",
+   "category": "info",
+   "phrase": "about this box",
+   "command": "printf 'Model: '; getprop ro.product.model; printf 'Android: '; getprop ro.build.version.release; printf 'Processor type: '; getprop ro.product.cpu.abi",
+   "explanation": "Shows the box's model, Android version and processor type.",
+   "needs": [
+    "getprop"
+   ],
+   "tier": "basic",
+   "also": [
+    "what box is this"
+   ]
+  },
+  {
+   "id": "memory",
+   "category": "info",
+   "phrase": "how much memory",
+   "command": "free -h",
+   "explanation": "Shows how much memory (RAM) is used and free.",
+   "needs": [
+    "free"
+   ],
+   "tier": "basic",
+   "also": [
+    "memory"
+   ]
+  },
+  {
+   "id": "running",
+   "category": "info",
+   "phrase": "what is running",
+   "command": "ps",
+   "explanation": "Lists what is running inside the terminal. Android doesn't let it see other apps.",
+   "needs": [
+    "ps"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "clock",
+   "category": "info",
+   "phrase": "what time is it",
+   "command": "date",
+   "explanation": "Shows the date and time.",
+   "needs": [
+    "date"
+   ],
+   "tier": "basic",
+   "also": [
+    "time"
+   ]
+  },
+  {
+   "id": "ip",
+   "category": "network",
+   "phrase": "what is my ip",
+   "command": "",
+   "explanation": "Shows this box's address on your home network.",
+   "needs": [],
+   "tier": "basic",
+   "action": "local-ip",
+   "also": [
+    "my ip",
+    "ip address"
+   ]
+  },
+  {
+   "id": "ping",
+   "category": "network",
+   "phrase": "test internet",
+   "command": "ping -c 4 1.1.1.1",
+   "explanation": "Sends 4 test messages to Cloudflare's 1.1.1.1 to see if the internet answers.",
+   "needs": [
+    "ping"
+   ],
+   "tier": "basic",
+   "also": [
+    "is the internet working"
+   ]
+  },
+  {
+   "id": "dns",
+   "category": "network",
+   "phrase": "test names",
+   "command": "ping -c 4 cloudflare.com",
+   "explanation": "Checks that website names can be looked up.",
+   "needs": [
+    "ping"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "wifiinfo",
+   "category": "network",
+   "phrase": "wifi details",
+   "command": "termux-wifi-connectioninfo",
+   "explanation": "Shows the Wi-Fi connection: name, signal and speed. Android may ask for location permission.",
+   "needs": [
+    "termux-wifi-connectioninfo"
+   ],
+   "tier": "api"
+  },
+  {
+   "id": "upd",
+   "category": "software",
+   "phrase": "update terminal apps",
+   "command": "pkg update && pkg upgrade",
+   "explanation": "Updates the software inside the terminal. It does not update the box.",
+   "needs": [
+    "pkg"
+   ],
+   "tier": "basic",
+   "confirm": true,
+   "needs_repo": true
+  },
+  {
+   "id": "installed",
+   "category": "software",
+   "phrase": "what is installed",
+   "command": "pkg list-installed",
+   "explanation": "Lists the software installed inside the terminal.",
+   "needs": [
+    "pkg"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "androidapps",
+   "category": "software",
+   "phrase": "list android apps",
+   "command": "pm list packages -3",
+   "explanation": "Lists apps added to the box, by their internal names.",
+   "needs": [
+    "pm"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "clean",
+   "category": "software",
+   "phrase": "clear downloaded installers",
+   "command": "pkg clean",
+   "explanation": "Deletes installer files pkg has kept, to free space. Installed software stays.",
+   "needs": [
+    "pkg"
+   ],
+   "tier": "basic",
+   "confirm": true
+  },
+  {
+   "id": "space",
+   "category": "files",
+   "phrase": "disk space",
+   "command": "df -h \"$HOME\"",
+   "explanation": "Shows how full the box's storage is.",
+   "needs": [
+    "df"
+   ],
+   "tier": "basic",
+   "also": [
+    "free space",
+    "storage"
+   ]
+  },
+  {
+   "id": "big",
+   "category": "files",
+   "phrase": "biggest folders",
+   "command": "du -sh \"$HOME\"/* 2>/dev/null | sort -h | tail -n 10",
+   "explanation": "Shows what takes the most room in your home folder.",
+   "needs": [
+    "du",
+    "sort",
+    "tail"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "here",
+   "category": "files",
+   "phrase": "show files",
+   "command": "ls -lh",
+   "explanation": "Lists the files in the folder you are in.",
+   "needs": [
+    "ls"
+   ],
+   "tier": "basic",
+   "also": [
+    "what is here"
+   ]
+  },
+  {
+   "id": "storage",
+   "category": "files",
+   "phrase": "set up storage",
+   "command": "termux-setup-storage",
+   "explanation": "Lets the terminal see shared folders such as Download, under ~/storage. Say Allow on the screen.",
+   "needs": [
+    "termux-setup-storage"
+   ],
+   "tier": "basic",
+   "confirm": true
+  },
+  {
+   "id": "shared",
+   "category": "files",
+   "phrase": "show shared folders",
+   "command": "ls -l \"$HOME/storage\"",
+   "explanation": "Lists the shared folders made by \"set up storage\".",
+   "needs": [
+    "ls"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "volup",
+   "category": "sound",
+   "phrase": "volume up",
+   "command": "",
+   "explanation": "Turns the box's media volume up one step. A TV or receiver may control the real volume.",
+   "needs": [
+    "termux-volume"
+   ],
+   "tier": "api",
+   "action": "volume",
+   "step": "up"
+  },
+  {
+   "id": "voldown",
+   "category": "sound",
+   "phrase": "volume down",
+   "command": "",
+   "explanation": "Turns the media volume down one step.",
+   "needs": [
+    "termux-volume"
+   ],
+   "tier": "api",
+   "action": "volume",
+   "step": "down"
+  },
+  {
+   "id": "mute",
+   "category": "sound",
+   "phrase": "mute",
+   "command": "",
+   "explanation": "Sets the media volume to zero.",
+   "needs": [
+    "termux-volume"
+   ],
+   "tier": "api",
+   "action": "volume",
+   "step": "off"
+  },
+  {
+   "id": "volshow",
+   "category": "sound",
+   "phrase": "show volume",
+   "command": "termux-volume",
+   "explanation": "Shows the volume of each kind of sound.",
+   "needs": [
+    "termux-volume"
+   ],
+   "tier": "api"
+  },
+  {
+   "id": "toast",
+   "category": "sound",
+   "phrase": "show a test message",
+   "command": "termux-toast 'Hello from DOIT'",
+   "explanation": "Puts a small message on the screen.",
+   "needs": [
+    "termux-toast"
+   ],
+   "tier": "api"
+  },
+  {
+   "id": "say",
+   "category": "sound",
+   "phrase": "say hello",
+   "command": "termux-tts-speak 'Hello from DOIT'",
+   "explanation": "Speaks out loud. Needs a text-to-speech engine on the box.",
+   "needs": [
+    "termux-tts-speak"
+   ],
+   "tier": "api"
+  },
+  {
+   "id": "awake",
+   "category": "power",
+   "phrase": "keep awake",
+   "command": "termux-wake-lock",
+   "explanation": "Stops the processor sleeping while the terminal works, for long downloads.",
+   "needs": [
+    "termux-wake-lock"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "unawake",
+   "category": "power",
+   "phrase": "allow sleep",
+   "command": "termux-wake-unlock",
+   "explanation": "Undoes \"keep awake\".",
+   "needs": [
+    "termux-wake-unlock"
+   ],
+   "tier": "basic"
+  },
+  {
+   "id": "leave",
+   "category": "power",
+   "phrase": "leave doit os",
+   "command": "",
+   "explanation": "Explains how to move to another OS, and can restart into recovery after a yes.",
+   "needs": [],
+   "tier": "basic",
+   "action": "leave",
+   "also": [
+    "restart into recovery",
+    "install another os",
+    "remove doit os"
+   ]
+  },
+  {
+   "id": "adb-connect",
+   "category": "adb",
+   "phrase": "connect adb",
+   "command": "adb connect {adb}",
+   "explanation": "Connects the terminal to the box's Network debugging. Say Allow on the screen.",
+   "needs": [
+    "adb"
+   ],
+   "tier": "adb",
+   "confirm": true,
+   "warning": "This gives the terminal more power over the box. Read: doit help adb"
+  },
+  {
+   "id": "shot",
+   "category": "adb",
+   "phrase": "take a screenshot",
+   "command": "adb -s {adb} exec-out screencap -p > \"$HOME/screenshot.png\"",
+   "explanation": "Saves a picture of the screen as ~/screenshot.png (replaces the last one).",
+   "needs": [
+    "adb"
+   ],
+   "tier": "adb",
+   "also": [
+    "screenshot"
+   ],
+   "confirm": true
+  },
+  {
+   "id": "open",
+   "category": "adb",
+   "phrase": "open an app",
+   "command": "",
+   "explanation": "Lists the apps added to the box and opens the one you pick.",
+   "needs": [
+    "adb"
+   ],
+   "tier": "adb",
+   "action": "open-app"
+  },
+  {
+   "id": "sleep",
+   "category": "adb",
+   "phrase": "sleep the box",
+   "command": "adb -s {adb} shell input keyevent KEYCODE_SLEEP",
+   "explanation": "Puts the box to sleep.",
+   "needs": [
+    "adb"
+   ],
+   "tier": "adb",
+   "confirm": true
+  },
+  {
+   "id": "restart",
+   "category": "adb",
+   "phrase": "restart the box",
+   "command": "adb -s {adb} reboot",
+   "explanation": "Restarts the box.",
+   "needs": [
+    "adb"
+   ],
+   "tier": "adb",
+   "confirm": true,
+   "warning": "Anything running will close."
+  },
+  {
+   "id": "planned-game-mode",
+   "category": "planned",
+   "phrase": "game mode",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "DOIT OS's game mode doesn't exist yet",
+   "also": []
+  },
+  {
+   "id": "planned-desktop-mode",
+   "category": "planned",
+   "phrase": "desktop mode",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "the desktop and taskbar don't exist yet",
+   "also": [
+    "go to desktop"
+   ]
+  },
+  {
+   "id": "planned-game-library",
+   "category": "planned",
+   "phrase": "game library",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "the game library doesn't exist yet",
+   "also": []
+  },
+  {
+   "id": "planned-record-screen",
+   "category": "planned",
+   "phrase": "record screen",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "screen recording is not built yet",
+   "also": []
+  },
+  {
+   "id": "planned-system-update-from-usb",
+   "category": "planned",
+   "phrase": "system update from usb",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "updating from a USB file is not built yet",
+   "also": [
+    "update the box"
+   ]
+  },
+  {
+   "id": "planned-backup",
+   "category": "planned",
+   "phrase": "backup",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "backup and recovery is not built yet",
+   "also": []
+  },
+  {
+   "id": "planned-open-files",
+   "category": "planned",
+   "phrase": "open files",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "Doit explorer doesn't exist yet",
+   "also": [
+    "file explorer"
+   ]
+  },
+  {
+   "id": "planned-task-monitor",
+   "category": "planned",
+   "phrase": "task monitor",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "the task monitor doesn't exist yet",
+   "also": []
+  },
+  {
+   "id": "planned-offline-mode",
+   "category": "planned",
+   "phrase": "offline mode",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "the Offline mode switch is not built yet",
+   "also": []
+  },
+  {
+   "id": "planned-performance",
+   "category": "planned",
+   "phrase": "performance",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "performance profiles are not built or tested yet",
+   "also": []
+  },
+  {
+   "id": "planned-ai-helper",
+   "category": "planned",
+   "phrase": "ai helper",
+   "command": "",
+   "explanation": "",
+   "needs": [],
+   "tier": "planned",
+   "status": "planned",
+   "why": "the AI helper is left for later",
+   "also": []
+  }
+ ]
+}
