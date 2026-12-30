@@ -1,0 +1,13 @@
+<resources>
+    <!-- DO IT Dark: ink and navy, mint accent. -->
+    <style name="DoitDark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorBackground">#0b0e16</item>
+        <item name="android:windowBackground">#0b0e16</item>
+        <item name="android:colorBackgroundFloating">#161c33</item>
+        <item name="android:colorAccent">#7ee0c3</item>
+        <item name="android:colorPrimary">#161c33</item>
+        <item name="android:textColorPrimary">#f4f6fb</item>
+        <item name="android:statusBarColor">#0b0e16</item>
+        <item name="android:navigationBarColor">#0b0e16</item>
+    </style>
+</resources>

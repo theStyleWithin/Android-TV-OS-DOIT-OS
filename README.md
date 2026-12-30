@@ -62,6 +62,7 @@ what DOIT-OS changes.
 | `overlay/` | Android settings overrides |
 | `bootanimation/` | Boot animation and the script that makes it |
 | `tools/` | [Build script](docs/BUILD_SCRIPT.md), not yet run through a real build |
+| `explorer/` | [Doit explorer](explorer/README.md), the file manager; not yet run on Android |
 | `terminal/` | The planned terminal's [command layer](terminal/README.md), not yet run on Android; Apache 2.0 |
 | `manifests/doitos.xml` | Adds this repository to a LineageOS source tree |
 | `docs/` | [roadmap](docs/ROADMAP.md), [build](docs/BUILD.md), [flashing](docs/FLASHING.md), [packages](docs/PACKAGES.md), [network](docs/NETWORK.md), [replacements](docs/REPLACEMENTS.md) |
